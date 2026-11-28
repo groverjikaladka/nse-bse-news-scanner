@@ -1496,12 +1496,5 @@
     "text": "New Order Received",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
-  },
-  {
-    "date": "2026-11-21T22:31:34.717749",
-    "company": "Interarch Building Solutions Ltd",
-    "text": "Disclosure under Regulation 30 of the SEBI(LODR) Regulations, 2015, regarding receipt of Show cause Notice from the Income Tax Department",
-    "categories": "Litigation/Regulatory Action",
-    "source": "BSE"
   }
 ]
