@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-30T14:15:58.619832",
+    "company": "OM Infra Ltd",
+    "text": "[Value: RS 400 CRORE (VIA NEWS)] Om Infra hereby informs regarding receipt of letter of Acceptance for Andheri Medium Irrigation Project in Rajasthan from Water Resource Department (WRD), Rajasthan.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-11-30T12:01:15.756022",
     "company": "Faalcon Concepts Ltd",
     "text": "Received new work order from Modern Floor Mills Private Limited for Goodearth Capital Crest located at Plot No. 15, Block B, Lawrence Road, Industrial Area, Delhi - 110035, India for amounting Rs. 10,25,67,100.",
@@ -1481,13 +1488,6 @@
     "company": "Blue Cloud Softech Solutions Ltd",
     "text": "[Value: 147 CRORE (VIA NEWS)] Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Receipt of Work Order",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-23T08:45:47.786749",
-    "company": "Lords Mark Industries Ltd",
-    "text": "Intimation about launch of Radiation Free Breast Cancer screening device",
-    "categories": "Regulatory/Drug Approval",
     "source": "BSE"
   }
 ]
