@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-01T17:46:38.630935",
+    "company": "Sagar Cements Limited",
+    "text": "Sagar Cements Limited has informed the Exchange about Hyderabad II Bench of Hon'ble National Company Law Tribunal, vide it's order dated 30th November, 2026, has directed the Company to convene meetings of the Equity Shareholders and Unsecured Creditors of both the Transferor Company and the Transferee Company and dispensed with convening the meetings of the Secured Creditors in relation to the proposed Scheme of Amalgamation of Andhra Cements Limited (Transferor Company) with Sagar Cements Limi",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-01T17:46:37.289853",
+    "company": "Clean Max Enviro Energy Solutions Ltd",
+    "text": "Composite Scheme of Amalgamation among Clean Max Tasman Private Limited, Clean Max Nevada Private Limited, Clean Max Celestial Private Limited, Clean Max Atlas Private Limited and Clean Max Enviro Energy Solutions Limited and various other matters incidental, consequential or otherwise integrally connected therewith.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-01T17:31:52.293441",
     "company": "Andhra Cements Limited",
     "text": "Andhra Cements Limited has informed the Exchange regarding 'Submiting the NCLT Order Dated 30.11.2026'.",
@@ -1614,20 +1628,6 @@
     "company": "Kalpataru Ltd",
     "text": "Intimation regarding the receipt of Regional Director Confirmation Order for the Scheme of Arrangement (Merger by Absorption) of Kalpataru Hills Residency Private Limited, step down wholly-owned subsidiary, with Kalpataru Properties (Thane) Limited, wholly-owned subsidiary of the Company",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-24T12:16:01.475534",
-    "company": "Gland Pharma Limited",
-    "text": "Gland Pharma Limited has informed the Exchange about Receipt of EIR from USFDA for Company's VSEZ Sterile Oncology Formulations Facility",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-11-24T12:15:59.870611",
-    "company": "Gland Pharma Ltd",
-    "text": "Receipt of EIR from USFDA for Company''s VSEZ Sterile Oncology Formulations Facility",
-    "categories": "Regulatory/Drug Approval",
     "source": "BSE"
   }
 ]
