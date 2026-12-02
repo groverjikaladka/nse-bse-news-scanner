@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T19:16:01.594320",
+    "company": "Quadrant Televentures Ltd-$",
+    "text": "Approval for extinguishment/cancellation of existing shares and allotment of fresh equity shares pursuant of Resolution plan approved by NCLT",
+    "categories": "Financial/Results",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-02T19:01:12.628976",
     "company": "Gallantt Ispat Ltd",
     "text": "Submission of revised intimation regarding successful recommencement of commercial operations of various units of the Company at its Gorakhpur facility following the completion of capacity expansion.",
@@ -1741,12 +1748,5 @@
     "text": "[Value: RS 10.77 CRORE (VIA NEWS)] Intimation on Execution of Bimco Charter Party with M/s. Hindustan Oil Exploration Company Limited for Charter Hire of Vessel \"SEAMEC III\"",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
-  },
-  {
-    "date": "2026-11-25T13:31:37.842171",
-    "company": "Beta Drugs Limited",
-    "text": "Beta Drugs Limited has informed the Exchange regarding a press release dated November 25, 2026, titled \"Beta Drugs Limited receives COFEPRIS certification for select Oncology Products, reinforcing Its global quality credentials and strengthening its position in the high-growth Mexican Oncology market\".",
-    "categories": "Partnership/Certification",
-    "source": "NSE"
   }
 ]
