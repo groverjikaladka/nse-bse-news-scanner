@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T20:15:52.877267",
+    "company": "Atharva Poly-Plast Ltd",
+    "text": "Intimation under Regulation 30 of the SEBI LODR Regulations regarding receipt of purchase order worth approximately Rs. 6.50 Crores.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-02T19:31:31.637899",
     "company": "Dalmia Bharat Ltd",
     "text": "Please find attached daily Buyback Report",
@@ -1712,13 +1719,6 @@
     "company": "Zydus Lifesciences Ltd",
     "text": "Zydus receives EIR from the USFDA for its API Unit - 2 manufacturing plant at Ankleshwar.",
     "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-25T14:31:28.292686",
-    "company": "Eicher Motors Ltd",
-    "text": "Royal Enfield signs Rs. 1,000 Crore MoU with Tamil Nadu Government for EV Ecosystem Expansion",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
