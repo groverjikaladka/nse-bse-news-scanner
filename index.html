@@ -46,23 +46,23 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 02 Dec 2026, 11:45 AM IST</span>
+<span class="updated">Last updated: 02 Dec 2026, 12:01 PM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">226</div>
+<div class="stat-value">231</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
-<div class="stat-value">98</div>
+<div class="stat-value">99</div>
 <div class="stat-label">Order Wins / Contracts</div>
 </div>
 <div class="stat" onclick="filterBy('Drug')" id="stat-drug">
-<div class="stat-value">14</div>
+<div class="stat-value">15</div>
 <div class="stat-label">Regulatory / Drug</div>
 </div>
 <div class="stat" onclick="filterBy('M&A')" id="stat-ma">
-<div class="stat-value">77</div>
+<div class="stat-value">78</div>
 <div class="stat-label">M&A / Corporate</div>
 </div>
 </div>
@@ -74,7 +74,37 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="Order/MoU/Contract">
+<tbody id="table-body"><tr data-category="Capacity/Expansion">
+<td class="date">02 Dec 2026, 12:01 PM</td>
+<td class="company">Kabra Extrusion Technik Limited</td>
+<td class="text">Kabra Extrusion Technik Limited has informed the Exchange about Successful Execution and Commissioning of a Cumulative 15 MWh Battery Energy Storage System (BESS) Project at Jaisalmer, Rajasthan</td>
+<td><span class="badge" style="background:#8b5cf6">Capacity/Expansion</span></td>
+<td><span class="source">NSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
+<td class="date">02 Dec 2026, 12:01 PM</td>
+<td class="company">Sukhjit Starch & Chemicals Limited</td>
+<td class="text">that the Board of Directors at its meeting held today i.e. Wednesday, December 02, 2026 has inter-alia approved the proposal for buyback of up to 18,00,000 (Eighteen Lakhs) fully paid-up equity shares of the Company having a face value of INR 5/- (Indian Rupees Five only) each ("Equity Shares"), at ...</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">NSE</span></td>
+</tr><tr data-category="Capacity/Expansion">
+<td class="date">02 Dec 2026, 12:01 PM</td>
+<td class="company">Kabra Extrusiontechnik Ltd</td>
+<td class="text">Intimation</td>
+<td><span class="badge" style="background:#8b5cf6">Capacity/Expansion</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Order/MoU/Contract">
+<td class="date">02 Dec 2026, 12:01 PM</td>
+<td class="company">Axis Solutions Ltd</td>
+<td class="text">[Value: RS 43.51 CRORE (VIA NEWS)] Exection of loan agreement with Vivriti Capital</td>
+<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Regulatory/Drug Approval">
+<td class="date">02 Dec 2026, 12:01 PM</td>
+<td class="company">Senores Pharmaceuticals Ltd</td>
+<td class="text">We wish to inform that Apnar Pharma Private Limited, Subsidiary Company, has received Establishment Inspection Report (EIR)  from United States Food and Drug Administration for its manufacturing facility.</td>
+<td><span class="badge" style="background:#10b981">Regulatory/Drug Approval</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Order/MoU/Contract">
 <td class="date">02 Dec 2026, 11:31 AM</td>
 <td class="company">Larsen & Toubro Ltd</td>
 <td class="text">[Value: 15,000 CR (VIA NEWS)] L&T Wins (Major*) Order for Bengaluru Airport Expansion</td>
