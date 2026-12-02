@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02T18:31:33.921023",
+    "company": "Nanta Tech Ltd",
+    "text": "[Value: 2.90 CRORE (VIA NEWS)] Intimation of receipt of Purchase Order from International Refreshment (India) Private Limited, a part of the Coca Cola in India",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-02T18:31:32.872796",
+    "company": "Max Estates Ltd",
+    "text": "Please find attached the intimation of droping the entire demand by GST authority proposed under show cause notice.",
+    "categories": "Litigation/Regulatory Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-02T18:16:07.257605",
     "company": "Goyal Aluminiums Limited",
     "text": "Goyal Aluminiums Limited has informed the Exchange about Intimation under Regulation 30 SEBI (LODR) Regulations 2015 regarding the divestment ofits stake in Wroley E India Private Limited ( Associate Company\")",
@@ -1727,19 +1741,5 @@
     "text": "Beta Drugs Limited has informed the Exchange regarding a press release dated November 25, 2026, titled \"Beta Drugs Limited receives COFEPRIS certification for select Oncology Products, reinforcing Its global quality credentials and strengthening its position in the high-growth Mexican Oncology market\".",
     "categories": "Partnership/Certification",
     "source": "NSE"
-  },
-  {
-    "date": "2026-11-25T13:01:14.147862",
-    "company": "Craftsman Automation Limited",
-    "text": "Craftsman Automation Limited has informed the Exchange about Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and in continuation of our earlier intimations relating to the Company s manufacturing facility at Kothavadi, Coimbatore, we wish to inform you that Phase II of the Kothavadi Plant was virtually inaugurated today by the Hon ble Chief Minister of Tamil Nadu.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-11-25T13:01:11.920489",
-    "company": "Craftsman Automation Ltd",
-    "text": "Pursuant to Regulation 30 read with schedule III of the SEBI (LODR) Regulations, 2015, and in continuation of our earlier intimations relating to the Company''s manufacturing facility at Kothavadi, Coimbatore, we wish to inform you that Phase II of the Kothavadi Plant was virtually inaugurated today, by the Hon''ble Chief Minister of Tamil Nadu.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
   }
 ]
