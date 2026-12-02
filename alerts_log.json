@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T17:31:30.230495",
+    "company": "Om Metallogic Ltd",
+    "text": "[Value: RS 16.51 CRORE (VIA NEWS)] Pursuant to Regulation 30 of the SEBI (LODR) Regulation, 2015, we wish to inform you that Om Metallogic Limited has received a purchase order from a customer.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-02T17:15:59.392858",
     "company": "Narayana Hrudayalaya Ltd.",
     "text": "Narayana Hrudayalaya Ltd. has informed the Exchange about Amalgamation/Merger - Filing of the Order of the Hon ble National Company Law Tribunal, Bengaluru Bench sanctioning the Scheme of Arrangement between Meridian Medical Research and Hospital Limited and NarayanaHrudayalaya Limited and their respective shareholders and creditors.",
@@ -1739,13 +1746,6 @@
     "date": "2026-11-25T12:31:23.123200",
     "company": "VTM Ltd",
     "text": "[Value: 50 CR (VIA NEWS)] We wish to inform you that the Company has signed a non-binding Memorandum of Understanding (MoU) with the Government of Tamil Nadu (Go TN) through its Nodal Agency \" \"Guidance\".\r\n",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-25T12:01:10.301907",
-    "company": "Indobell Insulations Ltd",
-    "text": "[Value: RS 194.7 CRORE (VIA NEWS)] Export Order for $97,368.00",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
