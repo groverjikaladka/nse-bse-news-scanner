@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02T15:01:27.251433",
+    "company": "Haleos Labs Ltd",
+    "text": "In continuation of earlier communication dated November 11, 2026, Company has entered into a Collaboration Agreement with HRV.",
+    "categories": "Partnership/Certification",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-02T14:15:52.706180",
     "company": "Sukhjit Starch & Chemicals Limited",
     "text": "Sukhjit Starch & Chemicals Limited has informed the Exchange about the Certified True Copy of the Board Resolution for the Buyback of Equity Shares Passed at the Board Meeting Dt. 02 December, 2026.",
@@ -1662,20 +1669,6 @@
     "date": "2026-11-25T10:31:24.123637",
     "company": "Highway Infrastructure Ltd",
     "text": "[Value: RS 12 CRORE (VIA NEWS)] Revised filing of work order received for construction and development of Highway Aerocity.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-25T09:31:26.406487",
-    "company": "Highway Infrastructure Limited",
-    "text": "Highway Infrastructure Limited has informed the Exchange regarding a press release dated November 25, 2026, titled \"Press Release for work order for development of Highway Aerocity Residential Project.\".",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-11-25T09:31:25.040242",
-    "company": "Highway Infrastructure Ltd",
-    "text": "[Value: RS 12 CRORE (VIA NEWS)] Press Release for the work order for development of Highway Aerocity Residential Projects",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
