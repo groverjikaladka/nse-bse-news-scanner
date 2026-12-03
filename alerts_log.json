@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-03T14:01:17.836251",
+    "company": "Piramal Pharma Limited",
+    "text": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 - Successful closure of US FDA Inspection at PiramalPharma s manufacturing facility located at Morpeth (UK) facility",
+    "categories": "Regulatory/Drug Approval",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-03T14:01:16.337693",
+    "company": "Tata Power Company Ltd",
+    "text": "[Value: 351.3 CR (VIA NEWS)] Disclosure under Reg 30 - Bagging of Contract",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-03T14:01:15.433714",
+    "company": "Piramal Pharma Ltd",
+    "text": "Please refer attached file",
+    "categories": "Regulatory/Drug Approval",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-03T14:01:14.805916",
+    "company": "Dee Development Engineers Ltd",
+    "text": "[Value: 30 CRORE (VIA NEWS)] DEE Development Engineers Limited has announced that its wholly Owned Subsidiary M/s DEE Fabricom India Private Limited has received its second highest Order in this financial year.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-03T13:01:24.702374",
     "company": "United Drilling Tools Ltd",
     "text": "[Value: RS 1.73 CRORE (VIA NEWS)] Receipt of order from Oil India Limited for supply of Large OD casing pipe with multi start connector",
@@ -1678,12 +1706,5 @@
     "text": "Acme Solar Holdings Limited has informed the Exchange about Commissioning of Battery Energy Storage Systems (BESS) Project",
     "categories": "Capacity/Expansion",
     "source": "NSE"
-  },
-  {
-    "date": "2026-11-26T08:31:17.474875",
-    "company": "ACME Solar Holdings Ltd",
-    "text": "Commissioning of Battery Energy Storage Systems (BESS) Project",
-    "categories": "Capacity/Expansion",
-    "source": "BSE"
   }
 ]
