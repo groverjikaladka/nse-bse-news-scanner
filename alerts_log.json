@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-03T17:45:55.781723",
+    "company": "United Textiles Ltd",
+    "text": "\r\nEntering into a MOU  with Elasto Textiles Pvt. Limited",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-03T17:31:31.010099",
     "company": "Dalmia Bharat Ltd",
     "text": "Please find attached daily buyback report",
@@ -1748,12 +1755,5 @@
     "text": "Shilpa Medicare Limited has informed the Exchange about Receipt of Establishment Inspection Report (EIR) from USFDA for Unit VII of Shilpa Medicare Limited,Analytical Services Division, Hyderabad.",
     "categories": "Regulatory/Drug Approval",
     "source": "NSE"
-  },
-  {
-    "date": "2026-11-26T12:15:55.468304",
-    "company": "Indobell Insulations Ltd",
-    "text": "New Domestic Order valuing Rs 1.09 Cr.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
   }
 ]
