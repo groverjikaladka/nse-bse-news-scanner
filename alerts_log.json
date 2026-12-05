@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-05T17:15:50.873957",
+    "company": "Compuage Infocom Ltd",
+    "text": "Intimation of NCLT Order with respect to the replacement of the Liquidator",
+    "categories": "Financial/Results",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-05T15:31:20.573801",
     "company": "Prozone Realty Ltd",
     "text": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors, at its meeting held on December 5, 2026, has approved the buyback of fully paid-up equity shares of face value ?2 each, from shareholders (excluding Promoters and Promoter Group, including their associates), through the open market route via stock exchanges, at a maximum price of ?72 per share, for an aggregate amount not exceeding ? 81,00,",
@@ -1676,13 +1683,6 @@
     "date": "2026-11-28T12:01:07.117549",
     "company": "Oriental Rail Infrastructure Ltd",
     "text": "[Value: 4.11 CRORE (VIA NEWS)] Receipt of order from \"Rail Coach Factory, (RCF), Kapurthala, Indian Railways\"",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-28T11:45:51.512954",
-    "company": "Shayona Engineering Ltd",
-    "text": "[Value: RS 2.86 CRORE (VIA NEWS)] Intimation of Receipt of Purchase Order.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
