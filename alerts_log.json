@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-05T19:45:56.481359",
+    "company": "JK Cement Limited",
+    "text": "JK Cement Limited has informed the Exchange regarding 'Incident at Greenfield Project Site in Jaisalmer, Rajasthan'.",
+    "categories": "Capacity/Expansion",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-05T19:45:52.461644",
+    "company": "JK Cement Ltd",
+    "text": "Disclosure u/r 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Incident at Greenfield Project site in Jaisalmer, Rajasthan",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-05T19:15:50.452990",
     "company": "Asian Paints Limited",
     "text": "Asian Paints Limited has informed the Exchange about Amalgamation/Merger",
@@ -1670,20 +1684,6 @@
     "company": "POCL Enterprises Ltd",
     "text": "The Voting results and the consolidated Scrutinizer''s Report of the NCLT Convened Meeting of the Unsecured Creditors of the Company held on November 27, 2026 at 12:30 P.M. pursuant to the directions of the Hon''ble NCLT, Chennai Bench, in respect of Scheme of Amalgamation of Planetfirst Green Private Limited with and into POCL Enterprises LImited is enclosed herewith.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-28T14:15:51.769436",
-    "company": "Borana Weaves Limited",
-    "text": "Borana Weaves Limited has informed the Exchange regarding 'Intimation of Further Delay In Commissioning Of The 9.9 MW Hybrid Power Project'.",
-    "categories": "Capacity/Expansion",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-11-28T14:15:50.223407",
-    "company": "Borana Weaves Ltd",
-    "text": "Intimation of further delay in commissioning of the 9.9 MW Hybrid Power Project",
-    "categories": "Capacity/Expansion",
     "source": "BSE"
   }
 ]
