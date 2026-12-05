@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-05T17:31:22.086409",
+    "company": "Compuage Infocom Limited",
+    "text": "Compuage Infocom Limited has informed the Exchange regarding the NCLT Order received with respect to the replacement of Liquidator",
+    "categories": "Order/MoU/Contract, Financial/Results",
+    "source": "NSE"
+  },
+  {
     "date": "2026-12-05T17:15:50.873957",
     "company": "Compuage Infocom Ltd",
     "text": "Intimation of NCLT Order with respect to the replacement of the Liquidator",
@@ -1676,13 +1683,6 @@
     "date": "2026-11-28T12:45:47.371484",
     "company": "Ameenji Rubber Ltd",
     "text": "[Value: RS 13.15 CRORE (VIA NEWS)] Disclosure under Regulation 30 of the SEBI (Listing Obligations and disclosure Requirements) 2015",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-28T12:01:07.117549",
-    "company": "Oriental Rail Infrastructure Ltd",
-    "text": "[Value: 4.11 CRORE (VIA NEWS)] Receipt of order from \"Rail Coach Factory, (RCF), Kapurthala, Indian Railways\"",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
