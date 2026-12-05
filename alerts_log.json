@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-05T19:15:50.452990",
+    "company": "Asian Paints Limited",
+    "text": "Asian Paints Limited has informed the Exchange about Amalgamation/Merger",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-05T19:15:49.228149",
+    "company": "Asian Paints Ltd",
+    "text": "Find enclosed intimation pertaining to the effectiveness of the scheme of amalgamation of Nova Surface - Care Centre Private Limited with Harind Chemicals and Pharmaceuticals Private Limited",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-05T18:01:08.222790",
     "company": "Beezaasan Explotech Ltd",
     "text": "In-principle approval for the proposed amalgamation of Asawara Earthtech Limited with and into Beezaasan Explotech Limited - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
@@ -1670,13 +1684,6 @@
     "company": "Borana Weaves Ltd",
     "text": "Intimation of further delay in commissioning of the 9.9 MW Hybrid Power Project",
     "categories": "Capacity/Expansion",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-11-28T13:31:22.377009",
-    "company": "Artefact Projects Ltd",
-    "text": "[Value: RS 11.45 CRORE (VIA NEWS)] Letter of Award",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
