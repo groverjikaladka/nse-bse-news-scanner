@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08T15:31:24.753978",
+    "company": "Kothari Industrial Corporation Ltd",
+    "text": "[Value: 28 CRORE (VIA NEWS)] mou",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-08T15:16:06.998111",
     "company": "Mid East Portfolio Management Ltd",
     "text": "Submission of MOU with Saarthi Studios Private Limited",
@@ -1830,20 +1837,6 @@
     "date": "2026-12-01T10:45:49.570450",
     "company": "Dabur India Ltd",
     "text": "Alternation of Memorandum of Association upon Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-01T10:01:22.180707",
-    "company": "Dabur India Limited",
-    "text": "Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-01T10:01:20.963746",
-    "company": "Dabur India Ltd",
-    "text": "Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
     "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
