@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08T17:45:58.418433",
+    "company": "Spice Islands Industries Ltd-$",
+    "text": "Intimation regarding receipt of Ex-parte Interim Order - Cum - Show cause Notice from SEBI",
+    "categories": "Litigation/Regulatory Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-08T17:31:36.389573",
     "company": "TCC Concept Limited",
     "text": "TCC Concept Limited has informed the Exchange about Order in respect of Scheme of Amalgamation (Merger by Absorption).",
@@ -1830,27 +1837,6 @@
     "date": "2026-12-01T12:31:25.900493",
     "company": "Dabur India Ltd",
     "text": "Pursuant to the Scheme of Amalgamation between Sesa Care Private Limited (Transferor company) and Dabur India Limited (the Company), Sesa Care Bangladesh Private Limited, a wholly-owned subsidiary of the Transferor Company incorporated in Bangladesh, has become a wholly-owned subsidiary of the Company",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-01T12:15:56.546448",
-    "company": "Aequs Limited",
-    "text": "Intimation regarding filing of order of sanctioning the Scheme of Amalgamation between Aequs Limited (\"Transferee Company ) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ( Transferor Companies ) and their respective members and creditors under Section 233 of the Companies Act, 2013, with Registrar of Companies, Bengaluru.",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-01T12:15:55.345993",
-    "company": "Aequs Ltd",
-    "text": "Intimation regarding filing of order of sanctioning the Scheme of Amalgamation between Aequs Limited (\"Transferee Company') and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ('Transferor Companies') and their respective members and creditors under Section 233 of the Companies Act, 2013, with Registrar of Companies, Bengaluru.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-01T12:15:54.720053",
-    "company": "Aequs Ltd",
-    "text": "Intimation regarding alteration of the capital clause of Memorandum of Association of the Aequs Limited ('Company') pursuant to effectiveness of the Scheme of Amalgamation between Aequs Limited ('Transferee Company') and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ('Transferor Companies') and their respective members and creditors under Section 233 of the Companies Act, 2013",
     "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
