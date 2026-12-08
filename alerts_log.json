@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08T19:16:05.601289",
+    "company": "Harmony Capital Service Ltd",
+    "text": "The Stock Exchange and stakeholders are requested to take on record attached intimation under regulation 30.",
+    "categories": "Regulatory/Drug Approval",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-08T19:16:05.127777",
+    "company": "ZF Commercial Vehicle Control Systems India Ltd",
+    "text": "[Value: 3.51 CR (VIA NEWS)] Receipt of order from Regional office of EPFO, Ambattur",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-08T18:31:35.678832",
     "company": "Bharat Forge Ltd",
     "text": "Divestment of stake by Company''s wholly owned step-down subsidiary",
@@ -1810,20 +1824,6 @@
     "company": "Jhaveri Credits & Capital Ltd",
     "text": "[Value: RS 5.79 CRORE (VIA NEWS)] The Company has received Work Order from Ahmedabad Municipal corporation (AMC).",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-01T13:31:28.473730",
-    "company": "Network18 Media & Investments Limited",
-    "text": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015   Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly-owned subsidiary of the Company) with the Company ( Scheme )",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-01T13:31:26.976689",
-    "company": "Network 18 Media & Investments Ltd",
-    "text": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulaitons, 2015-Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly - owned subsidiary of the Company) with the Company (\"Scheme\")",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
