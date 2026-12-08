@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08T16:31:42.295059",
+    "company": "Dalmia Bharat Ltd",
+    "text": "Please find attached daily buyback report",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-08T16:15:58.263251",
     "company": "NIIT Learning Systems Ltd",
     "text": "NIIT Learning Systems Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 11/12/2026 ,inter alia, to consider and approve A meeting of the Board of Directors (\"the Board\") of NIIT Learning Systems Limited ('the Company') is scheduled to be held on December 11, 2026 to inter alia consider and approve proposal for buyback of equity shares of the Company and the matters necessary and incidental thereto, in accordance with the applicable provisions under the",
@@ -1817,20 +1824,6 @@
     "company": "HEG Advanced Materials Ltd",
     "text": "[Value: 40 CRORE (VIA NEWS)] Replus Engitech and EKA Mobility Sign MoU to Power Around 9,000 Electric Buses and Trucks with Up to 3 GWh of Battery Supply",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-01T11:01:12.770847",
-    "company": "Teamlease Services Limited",
-    "text": "Teamlease Services Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"TeamLease - Press Release pertaining to the divestment of stake in TeamLease EdTech Limited, Subsidiary of the Company\".",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-01T11:01:11.341491",
-    "company": "TeamLease Services Ltd",
-    "text": "TeamLease: Press Release pertaining to the divestment of stake in TeamLease EdTech Limited, subsidiary of the Company",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
