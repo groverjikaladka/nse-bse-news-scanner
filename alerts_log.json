@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09T17:31:26.514355",
+    "company": "Network People Services Technologies Ltd",
+    "text": "Pursuant to reg 30 read with schedule III, Part A, Para C of SEBI LODR regulations 2015, please find attached the intimation of receipt of Purchase Order of approximately Rs. 109.26 crores for your records",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-09T17:15:56.588800",
     "company": "Network People Services Technologies Limited",
     "text": "Network People Services Technologies Limited has informed the Exchange regarding ' Intimation of receipt of Purchase Order of approximately &#8377;109.26 Crore pursuant to Regulation 30 read with Schedule III, Part A, Para C of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
@@ -1684,41 +1691,6 @@
     "company": "Sukhjit Starch & Chemicals Ltd-$",
     "text": "The Record date for the purpose of buyback is Tuesday, 08 December, 2026.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-02T12:01:12.605459",
-    "company": "Kabra Extrusion Technik Limited",
-    "text": "Kabra Extrusion Technik Limited has informed the Exchange about Successful Execution and Commissioning of a Cumulative 15 MWh Battery Energy Storage System (BESS) Project at Jaisalmer, Rajasthan",
-    "categories": "Capacity/Expansion",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-02T12:01:12.032397",
-    "company": "Sukhjit Starch & Chemicals Limited",
-    "text": "that the Board of Directors at its meeting held today i.e. Wednesday, December 02, 2026 has inter-alia approved the proposal for buyback of up to 18,00,000 (Eighteen Lakhs) fully paid-up equity shares of the Company having a face value of INR 5/- (Indian Rupees Five only) each (\"Equity Shares\"), at a price of INR 250/- (Indian Rupees Two Hundred Fifty only) per Equity Share (\"Buyback Price\") payable in cash for an aggregate amount not exceeding INR 45,00,00,000/- (Indian Rupees Forty Five Crores",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-02T12:01:10.588745",
-    "company": "Kabra Extrusiontechnik Ltd",
-    "text": "Intimation",
-    "categories": "Capacity/Expansion",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-02T12:01:10.046350",
-    "company": "Axis Solutions Ltd",
-    "text": "[Value: RS 43.51 CRORE (VIA NEWS)] Exection of loan agreement with Vivriti Capital",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-02T12:01:09.218756",
-    "company": "Senores Pharmaceuticals Ltd",
-    "text": "We wish to inform that Apnar Pharma Private Limited, Subsidiary Company, has received Establishment Inspection Report (EIR)  from United States Food and Drug Administration for its manufacturing facility.",
-    "categories": "Regulatory/Drug Approval",
     "source": "BSE"
   }
 ]
