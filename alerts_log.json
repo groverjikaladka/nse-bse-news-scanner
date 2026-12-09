@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09T19:31:40.560632",
+    "company": "Om Power Transmission Ltd",
+    "text": "Intimation of receipt of order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-09T19:01:35.847773",
     "company": "JSW Infrastructure Ltd",
     "text": "Disclosure attached herewith.",
@@ -1677,20 +1684,6 @@
     "company": "Sukhjit Starch & Chemicals Ltd-$",
     "text": "Certified True Copy of the Board Resolution for the Buyback of the Equity Shares of the Company passed at the Board Meeting held today i.e. 02 December, 2026, is enclosed.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-02T14:01:21.988158",
-    "company": "Diamond Power Infrastructure Limited",
-    "text": "[Value: 435.71 CRORE (VIA NEWS)] Diamond Power Infrastructure Limited has informed the Exchange about Receiving of order from Adani Energy Solutions Limited through Memorandum of Understanding (MOU) dated December 2 , 2026",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-02T14:01:20.353843",
-    "company": "Diamond Power Infrastructure Ltd-$",
-    "text": "[Value: 1,614 CR (VIA NEWS)] Receipt of order from Adani Energy Solutions Limited through Memorandum of understanding dated December 2, 2026",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
