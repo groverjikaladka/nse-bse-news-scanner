@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09T16:15:52.193797",
+    "company": "Dalmia Bharat Ltd",
+    "text": "Please find attached Daily Buyback Report.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-09T15:01:21.121475",
     "company": "Jullundur Motor Agency (Delhi) Limited",
     "text": "Jullundur Motor Agency (Delhi) Limited has informed the Exchange about post Buyback Public Announcement",
@@ -1677,20 +1684,6 @@
     "company": "JSL Industries Ltd",
     "text": "[Value: 12.5 CR (VIA NEWS)] Receipt of Order",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-02T10:31:32.970832",
-    "company": "Concord Biotech Limited",
-    "text": "Concord Biotech Limited has informed the Exchange regarding 'Receipt of Establishment Inspection Report (EIR) from the U.S. Food and Drug Administration (USFDA) for Unit II   Valthera Formulation Facility'.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-02T10:31:31.292490",
-    "company": "Concord Biotech Ltd",
-    "text": "Receipt of Establishment Inspection Report (EIR) from the U.S. Food and Drug Administration (USFDA) for unit II - Valthera Formulation Facility",
-    "categories": "Regulatory/Drug Approval",
     "source": "BSE"
   }
 ]
