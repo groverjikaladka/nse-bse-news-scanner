@@ -46,11 +46,11 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 09 Dec 2026, 05:01 PM IST</span>
+<span class="updated">Last updated: 09 Dec 2026, 05:15 PM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">244</div>
+<div class="stat-value">246</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
@@ -62,7 +62,7 @@ tr.hidden { display: none; }
 <div class="stat-label">Regulatory / Drug</div>
 </div>
 <div class="stat" onclick="filterBy('M&A')" id="stat-ma">
-<div class="stat-value">112</div>
+<div class="stat-value">114</div>
 <div class="stat-label">M&A / Corporate</div>
 </div>
 </div>
@@ -74,7 +74,25 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="M&A/Corporate Action">
+<tbody id="table-body"><tr data-category="Order/MoU/Contract">
+<td class="date">09 Dec 2026, 05:15 PM</td>
+<td class="company">Network People Services Technologies Limited</td>
+<td class="text">Network People Services Technologies Limited has informed the Exchange regarding ' Intimation of receipt of Purchase Order of approximately &#8377;109.26 Crore pursuant to Regulation 30 read with Schedule III, Part A, Para C of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, ...</td>
+<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
+<td><span class="source">NSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
+<td class="date">09 Dec 2026, 05:15 PM</td>
+<td class="company">KFin Technologies Ltd</td>
+<td class="text">Please find attached an update on Composite Scheme of Amalgamation</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
+<td class="date">09 Dec 2026, 05:15 PM</td>
+<td class="company">DCW Ltd</td>
+<td class="text">This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Wednesday, December 09, 2026</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
 <td class="date">09 Dec 2026, 05:01 PM</td>
 <td class="company">Kfin Technologies Limited</td>
 <td class="text">KFINTECH: KFin Technologies Limited has informed the Exchange about an update on Composite Scheme of Amalgamation.</td>
@@ -1537,12 +1555,6 @@ Pursuant to Reg 42 of the SEBI (LODR) Reg read with Reg 9(i) of th...</td>
 <td class="company">Senores Pharmaceuticals Ltd</td>
 <td class="text">We wish to inform that Apnar Pharma Private Limited, Subsidiary Company, has received Establishment Inspection Report (EIR)  from United States Food and Drug Administration for its manufacturing facility.</td>
 <td><span class="badge" style="background:#10b981">Regulatory/Drug Approval</span></td>
-<td><span class="source">BSE</span></td>
-</tr><tr data-category="Order/MoU/Contract">
-<td class="date">02 Dec 2026, 11:31 AM</td>
-<td class="company">Larsen & Toubro Ltd</td>
-<td class="text">[Value: 15,000 CR (VIA NEWS)] L&T Wins (Major*) Order for Bengaluru Airport Expansion</td>
-<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
 <td><span class="source">BSE</span></td>
 </tr></tbody>
 </table>
