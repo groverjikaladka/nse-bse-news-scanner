@@ -46,11 +46,11 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 09 Dec 2026, 11:15 AM IST</span>
+<span class="updated">Last updated: 09 Dec 2026, 11:31 AM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">232</div>
+<div class="stat-value">236</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
@@ -58,11 +58,11 @@ tr.hidden { display: none; }
 <div class="stat-label">Order Wins / Contracts</div>
 </div>
 <div class="stat" onclick="filterBy('Drug')" id="stat-drug">
-<div class="stat-value">20</div>
+<div class="stat-value">23</div>
 <div class="stat-label">Regulatory / Drug</div>
 </div>
 <div class="stat" onclick="filterBy('M&A')" id="stat-ma">
-<div class="stat-value">104</div>
+<div class="stat-value">105</div>
 <div class="stat-label">M&A / Corporate</div>
 </div>
 </div>
@@ -74,7 +74,31 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="Partnership/Certification">
+<tbody id="table-body"><tr data-category="Regulatory/Drug Approval">
+<td class="date">09 Dec 2026, 11:31 AM</td>
+<td class="company">Strides Pharma Science Limited</td>
+<td class="text">Strides Pharma Science Limited has informed the Exchange regarding a press release dated December 09, 2026, titled "Strides receives USFDA Establishment Inspection Report (EIR) on continued cGMP status for its Formulations Facility at Alathur, Chennai".</td>
+<td><span class="badge" style="background:#10b981">Regulatory/Drug Approval</span></td>
+<td><span class="source">NSE</span></td>
+</tr><tr data-category="Regulatory/Drug Approval">
+<td class="date">09 Dec 2026, 11:31 AM</td>
+<td class="company">Strides Pharma Science Ltd</td>
+<td class="text">Strides receives USFDA Establishment Inspection Report (EIR) on continued cGMP status for its Formulations Facility at Alathur, Chennai</td>
+<td><span class="badge" style="background:#10b981">Regulatory/Drug Approval</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
+<td class="date">09 Dec 2026, 11:31 AM</td>
+<td class="company">Shukra Medtech Ltd</td>
+<td class="text">Execution of Joint Venture Agreement with EOFlow Co Ltd, Republic of Korea.</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Regulatory/Drug Approval">
+<td class="date">09 Dec 2026, 11:31 AM</td>
+<td class="company">Allcargo Terminals Ltd</td>
+<td class="text">Disclosure under Regulation 30- Administrative Warning Letter received from SEBI</td>
+<td><span class="badge" style="background:#10b981">Regulatory/Drug Approval</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Partnership/Certification">
 <td class="date">09 Dec 2026, 10:01 AM</td>
 <td class="company">Kellton Tech Solutions Limited</td>
 <td class="text">Kellton Tech Solutions Limited has informed the Exchange regarding a press release dated December 09, 2026, titled "Press Release - Kellton Moves into AI Infrastructure with Dedicated GPU Investment through Strategic Partnership with ESDS, Launches Kellton Private AI Inference for Regulated Enterpri...</td>
