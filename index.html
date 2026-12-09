@@ -46,15 +46,15 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 09 Dec 2026, 06:45 PM IST</span>
+<span class="updated">Last updated: 09 Dec 2026, 07:01 PM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">240</div>
+<div class="stat-value">242</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
-<div class="stat-value">87</div>
+<div class="stat-value">88</div>
 <div class="stat-label">Order Wins / Contracts</div>
 </div>
 <div class="stat" onclick="filterBy('Drug')" id="stat-drug">
@@ -74,7 +74,19 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="M&A/Corporate Action">
+<tbody id="table-body"><tr data-category="Partnership/Certification">
+<td class="date">09 Dec 2026, 07:01 PM</td>
+<td class="company">JSW Infrastructure Ltd</td>
+<td class="text">Disclosure attached herewith.</td>
+<td><span class="badge" style="background:#64748b">Partnership/Certification</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Order/MoU/Contract">
+<td class="date">09 Dec 2026, 07:01 PM</td>
+<td class="company">VA Tech Wabag Ltd</td>
+<td class="text">[Value: 2,400 CRORE (VIA NEWS)] Execution of Shareholders'' Agreement for establishment of Municipal Water Infrastructure Investment Platform</td>
+<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
 <td class="date">09 Dec 2026, 06:45 PM</td>
 <td class="company">Larsen & Toubro Limited</td>
 <td class="text">Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company</td>
