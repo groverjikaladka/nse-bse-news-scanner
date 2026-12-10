@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-10T21:31:33.472796",
+    "company": "Ceinsys Tech Limited",
+    "text": "[Value: RS 112.42 CRORE (VIA NEWS)] Ceinsys Tech Limited has informed the Exchange about Bagging/Receiving of orders/contracts - Intimation for receipt of Order from T Second India Private Limited",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-10T21:31:32.647989",
+    "company": "Mtar Technologies Limited",
+    "text": "[Value: 1,000 CRORE (VIA NEWS)] Mtar Technologies Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"MOU with Government of Telangana\".",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-10T21:31:30.897135",
+    "company": "MTAR Technologies Ltd",
+    "text": "[Value: 1,000 CRORE (VIA NEWS)] MOU with Government of Telangana",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-10T21:31:30.387911",
+    "company": "MTAR Technologies Ltd",
+    "text": "[Value: 1,000 CRORE (VIA NEWS)] Press release for MOU with Government of Telangana",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T21:01:24.195322",
     "company": "Ceinsys Tech Ltd",
     "text": "[Value: RS 112.42 CRORE (VIA NEWS)] Intimation for receipt of Order from T Second India Private Limited",
@@ -1741,19 +1769,5 @@
     "text": "Enclosed herewith is the intimation regarding the receipt of a Letter of Award (LOA) for new order valued at approximately Rs. 2,11,65,660/- for manufacturing and supply of EOT Cranes.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T16:01:16.998067",
-    "company": "Supreme Engineering Limited",
-    "text": "[Value: RS 2.84 CRORE (VIA NEWS)] Supreme Engineering Limited has informed the Exchange about Memorandum of Understanding/Agreements",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-03T16:01:16.086061",
-    "company": "Knowledge Marine & Engineering Works Limited",
-    "text": "Knowledge Marine & Engineering Works Limited has informed the Exchange about Receipt of First Motion Order in the Scheme of Amalgamation",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
   }
 ]
