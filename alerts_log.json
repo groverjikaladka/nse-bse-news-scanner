@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10T16:46:05.438614",
+    "company": "Info Edge (India) Limited",
+    "text": "Info Edge (India) Limited has informed the Exchange regarding Company Update on completion of Divestment of the Company s stake held in Medcords Healthcare Solutions Private Limited through wholly owned subsidiary, Startup Investments (Holding) Limited.",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-10T16:46:03.009425",
+    "company": "Info Edge (India) Ltd",
+    "text": "Company Update on completion of Divestment of the Company's stake held in Medcords Healthcare Solutions Private Limited through wholly owned subsidiary, Startup Investments (Holding) Limited.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T16:01:15.944416",
     "company": "The Ramco Cements Ltd",
     "text": "Increase in Authorised Share Capital of the company - Honourable National Company Law Tribunal, Chennai Bench vide its order dated 27.11.2026 has sanctioned the Scheme of Amalgamation of Ramco Windfarms limited with the company",
@@ -1643,19 +1657,5 @@
     "text": "Standard Engineering Technology Limited has informed the Exchange about Announcement on the Memorandum of Understanding between GScale Energy Private Limited, a subsidiary of the Company, and Schneider Electric India Private Limited",
     "categories": "Order/MoU/Contract",
     "source": "NSE"
-  },
-  {
-    "date": "2026-12-03T11:16:03.842110",
-    "company": "Jyothy Labs Ltd",
-    "text": "Intimation of newspaper advertisement of post buyback public announcement for the buyback of fully paid up equity shares of the Company having face value of Re. 1 /- each.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T11:16:03.120531",
-    "company": "Standard Engineering Technology Ltd",
-    "text": "[Value: 1,450 CRORE (VIA NEWS)] Please see annexed enclosure",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
   }
 ]
