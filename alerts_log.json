@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-10T17:15:58.256929",
+    "company": "Bal Pharma Limited",
+    "text": "Bal Pharma Limited has informed the Exchange about Clarification regarding the project cost of the Greenfield Project at Kadechur KIADB Industrial Area, Yadgir District, Karnataka",
+    "categories": "Capacity/Expansion",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-10T17:15:57.706718",
+    "company": "Prostarm Info Systems Limited",
+    "text": "[Value: 3.67 CRORE (VIA NEWS)] Prostarm Info Systems Limited has informed the Exchange about Approval for Execution of a long-term Battery Pack Technology License and Supply Agreement",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-10T17:15:55.797155",
+    "company": "Godawari Power and Ispat Ltd",
+    "text": "The Board of Directors of Godawari Power and Ispat Limited ('the Company') at its Meeting held today i.e. on 10.12.2026, has approved the strategic investment of Rs.27.60 Crores for obtaining/maintaining  stake in Solarcraft Power India 32 Private Limited (Solarcraft) A Subsidiary Company of Blupine Energy Private Limited for securing 40 M Wac Solar Power, by way of subscription to equity and other securities, as may be mutually decided, by the Company and Solarcraft, to enable the Company to pr",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T17:01:25.429580",
     "company": "Eureka Industries Ltd",
     "text": "Board approved Change of Name to Eureka Renewable, new object, shifting of Registered office to Rajkot, appointment and resignation of Director, reconstitution of Committees as per NCLT Order",
@@ -1671,12 +1692,5 @@
     "text": "IPCA Laboratories Limited has informed the Exchange about Updates on Scheme of Amalgamation",
     "categories": "M&A/Corporate Action",
     "source": "NSE"
-  },
-  {
-    "date": "2026-12-03T11:45:52.190969",
-    "company": "Ipca Laboratories Ltd",
-    "text": "Updates on Scheme of Amalgamation",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
   }
 ]
