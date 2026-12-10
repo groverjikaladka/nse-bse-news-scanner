@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-10T18:16:03.324975",
+    "company": "Oricon Enterprises Ltd-$",
+    "text": "Oricon Enterprises Limited has informed the exchange regarding outcome of board meeting held on December 10, 2026 to consider Buyback of Equity Shares",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T18:01:20.306033",
     "company": "Oricon Enterprises Limited",
     "text": "Oricon Enterprises Limited has informed the Exchange regarding Outcome of Board Meeting held on December 10, 2026 to consider Buyback of Equity Shares",
@@ -1698,34 +1705,6 @@
     "company": "United Drilling Tools Ltd",
     "text": "[Value: RS 1.73 CRORE (VIA NEWS)] Receipt of order from Oil India Limited for supply of Large OD casing pipe with multi start connector",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T12:45:59.821973",
-    "company": "Aurobindo Pharma Ltd",
-    "text": "Intimation of receipt Establishment Inspection Report (EIR) from US FDA for Auroactive Pharma Private Limited, a wholly owned subsidiary of the Company.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T12:31:29.542878",
-    "company": "Krebs Biochemicals and Industries Limited",
-    "text": "Krebs Biochemicals and Industries Limited has informed the Exchange regarding 'Update -Scheme of Amalgamation of Krebs Biochemicals & Industries Ltd. (\"Transferor Company\") with Ipca Laboratories Ltd. ( Transferee Company )'.",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-03T12:31:28.973940",
-    "company": "Aurobindo Pharma Limited",
-    "text": "Aurobindo Pharma Limited has informed the Exchange about receipt of Establishment Inspection Report (EIR) from US FDA for Auroactive Pharma Private Limited, a wholly owned subsidiary of the Company.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-03T12:31:27.757422",
-    "company": "Krebs Biochemicals & Industries Ltd-$",
-    "text": "The Company has enclosed herewith update regarding the scheme of amalgmation between Krebs Biochemiclas & Industries Limited with Ipca Laboratories Limited.",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
