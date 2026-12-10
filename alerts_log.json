@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10T17:31:46.149424",
+    "company": "Supriya Lifescience Ltd",
+    "text": "Daily Buyback Report",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-10T17:31:45.591156",
+    "company": "Minda Corporation Ltd",
+    "text": "The Board has approved at its meeting held today the capacity expansion projects.",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T17:15:58.256929",
     "company": "Bal Pharma Limited",
     "text": "Bal Pharma Limited has informed the Exchange about Clarification regarding the project cost of the Greenfield Project at Kadechur KIADB Industrial Area, Yadgir District, Karnataka",
@@ -1685,12 +1699,5 @@
     "text": "The Company has enclosed herewith update regarding the scheme of amalgmation between Krebs Biochemiclas & Industries Limited with Ipca Laboratories Limited.",
     "categories": "M&A/Corporate Action",
     "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T12:01:14.546148",
-    "company": "IPCA Laboratories Limited",
-    "text": "IPCA Laboratories Limited has informed the Exchange about Updates on Scheme of Amalgamation",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
   }
 ]
