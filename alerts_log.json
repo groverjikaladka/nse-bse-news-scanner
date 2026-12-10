@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10T19:31:32.824079",
+    "company": "Jyothy Labs Limited",
+    "text": "Jyothy Labs Limited has informed the Exchange about General Updates - Extinguishment of shares pursuant to buyback of equity shares",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-10T19:31:31.381043",
+    "company": "Jyothy Labs Ltd",
+    "text": "Completion of Extinguishment of Equity Shares pursuant to the Buyback by the Company",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T19:16:01.633607",
     "company": "Praj Industries Limited",
     "text": "[Value: 7,158 CRORE (VIA NEWS)] Praj Industries Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"Praj Industries and JK India eAgriTech Limited sign MOU to develop compressed biogasplants under joint venture\".",
@@ -1711,34 +1725,6 @@
     "date": "2026-12-03T14:45:51.935266",
     "company": "Crystal Crop Protection Ltd",
     "text": "[Value: 4,438 CRORE (VIA NEWS)] Receipt of Amount towards Insurance Claim pertaining to the Fire Incident at the Company''s Godown situated at Kundli, Haryana",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T14:01:17.836251",
-    "company": "Piramal Pharma Limited",
-    "text": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 - Successful closure of US FDA Inspection at PiramalPharma s manufacturing facility located at Morpeth (UK) facility",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-03T14:01:16.337693",
-    "company": "Tata Power Company Ltd",
-    "text": "[Value: 351.3 CR (VIA NEWS)] Disclosure under Reg 30 - Bagging of Contract",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T14:01:15.433714",
-    "company": "Piramal Pharma Ltd",
-    "text": "Please refer attached file",
-    "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-03T14:01:14.805916",
-    "company": "Dee Development Engineers Ltd",
-    "text": "[Value: 30 CRORE (VIA NEWS)] DEE Development Engineers Limited has announced that its wholly Owned Subsidiary M/s DEE Fabricom India Private Limited has received its second highest Order in this financial year.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
