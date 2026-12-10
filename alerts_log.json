@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10T15:31:31.793887",
+    "company": "Bharat Electronics Ltd",
+    "text": "BEL receives orders worth Rs.755 Crore.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-10T15:31:31.122705",
+    "company": "Finolex Cables Ltd",
+    "text": "Intimation Original Order dated 04.12.2026 issued by Assistant Commissioner CGST Patna, Bihar under Reg 30 of SEBI LODR",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-10T14:46:02.013105",
     "company": "Thomas Cook  (India)  Limited",
     "text": "Thomas Cook  (India)  Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"Thomas Cook (India) Ltd., SOTC Travel Ltd. and Travel Corporation (India) Ltd. receive internationally recognised ISO/IEC 27001:2022 certification for information security management, data protection and operational resilience\".",
