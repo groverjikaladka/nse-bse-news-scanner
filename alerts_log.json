@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-11T16:15:57.664006",
+    "company": "Sai Life Sciences Limited",
+    "text": "Sai Life Sciences Limited has informed regarding Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-11T16:15:56.525905",
+    "company": "Sai Life Sciences Limited",
+    "text": "[Value: RS 546.73 CRORE (VIA NEWS)] Sai Life Sciences Limited has informed the Exchange about Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-11T16:15:54.185621",
+    "company": "Sai Life Sciences Ltd",
+    "text": "[Value: RS 546.73 CRORE (VIA NEWS)] Please refer the attachment",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-11T15:16:02.397423",
     "company": "Medi Assist Healthcare Services Limited",
     "text": "Medi Assist Healthcare Services Limited has informed the Exchange about Copy of Newspaper Publication for post-buyback public announcement",
@@ -1740,13 +1761,6 @@
     "company": "Indoco Remedies Ltd",
     "text": "Further to the intimation dated September 05, 2026, on the audt conducted by USFDA at our Sterile Facilty (Plant II) at Goa, from August 27, 2026 to September 04, 2026, the Company has now received the EIR classyfying the facilty as VAI. Please find enclosed the press release in this regard.",
     "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-04T10:31:29.165576",
-    "company": "Tech Mahindra Ltd",
-    "text": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Plan of Merger of wholly owned subsidiaries",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
