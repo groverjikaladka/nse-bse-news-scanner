@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-11T22:01:27.151404",
+    "company": "JD Cables Ltd",
+    "text": "[Value: 20 CRORE (VIA NEWS)] Reg 30 of SEBI LODR 2015 for receipt of order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-11T21:01:17.333795",
     "company": "Rubicon Research Limited",
     "text": "Rubicon Research Limited has informed the Exchange about receipt of EIR report from USFDA for the Manufacturing Facility of the Company located at Satara.",
@@ -1908,13 +1915,6 @@
     "company": "DCW Ltd",
     "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Friday, December 04, 2026",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-04T16:16:06.628316",
-    "company": "Zydus Lifesciences Ltd",
-    "text": "USFDA inspection concludes at Zydus'' transdermal manufacturing plant at SEZ, Ahmedabad with NIL observations.",
-    "categories": "Regulatory/Drug Approval",
     "source": "BSE"
   }
 ]
