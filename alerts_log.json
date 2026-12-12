@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-12T14:45:53.897497",
+    "company": "Rubicon Research Ltd",
+    "text": "Receipt of EIR from the USFDA for unannounced pre-approval inspection of the company''s manufacturing facility in Pithampur, Madhya Pradesh",
+    "categories": "Regulatory/Drug Approval",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-12T13:31:25.829836",
     "company": "Century Extrusions Ltd",
     "text": "Commencement of operations of new Extrusion Press under Brownfield Expansion Project at the existing Kharagpur Plant.",
@@ -1769,12 +1776,5 @@
     "text": "[Value: 510.59 CRORE (VIA NEWS)] Receipt of Work Order",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
-  },
-  {
-    "date": "2026-12-05T09:15:50.533578",
-    "company": "Dr. Reddy's Laboratories Limited",
-    "text": "Dr. Reddy's Laboratories Limited has informed the Exchange regarding a press release dated December 05, 2026, titled \"Dr. Reddy s receives U.S. FDA approval for denosumab biosimilars SYBDENSI  and FIDONCY \".",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
   }
 ]
