@@ -46,11 +46,11 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 13 Dec 2026, 07:01 AM IST</span>
+<span class="updated">Last updated: 13 Dec 2026, 07:15 AM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">243</div>
+<div class="stat-value">244</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
@@ -62,7 +62,7 @@ tr.hidden { display: none; }
 <div class="stat-label">Regulatory / Drug</div>
 </div>
 <div class="stat" onclick="filterBy('M&A')" id="stat-ma">
-<div class="stat-value">99</div>
+<div class="stat-value">100</div>
 <div class="stat-label">M&A / Corporate</div>
 </div>
 </div>
@@ -74,7 +74,13 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="Order/MoU/Contract">
+<tbody id="table-body"><tr data-category="M&A/Corporate Action">
+<td class="date">13 Dec 2026, 07:15 AM</td>
+<td class="company">National Fittings Ltd</td>
+<td class="text">We are in receipt of observation letter from BSE/SEBI regarding the Scheme of Amalgamation between Avisa Private Limited & Banil Castings Private Limited with National Fittings Limited and the company taking steps to file application of the scheme with Hon''ble NCLT, Ahmedabad Bench.</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Order/MoU/Contract">
 <td class="date">12 Dec 2026, 11:01 PM</td>
 <td class="company">Fusion CX Ltd</td>
 <td class="text">[Value: 64.58 CRORE (VIA NEWS)] Loan from PKR Services Inc. has been repaid in full along with interest as per details enclosed</td>
