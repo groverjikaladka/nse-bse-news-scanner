@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14T17:15:53.243875",
+    "company": "Faalcon Concepts Ltd",
+    "text": "[Value: 10.26 CR (VIA NEWS)] Received new work order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-14T17:15:52.393935",
+    "company": "Prozone Realty Ltd",
+    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Monday, December 14, 2026",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-14T16:31:41.234123",
     "company": "The Great Eastern Shipping Company Limited",
     "text": "The Great Eastern Shipping Company Limited has informed the Exchange about General Updates regarding Buyback",
@@ -1845,27 +1859,6 @@
     "company": "Panama Petrochem Ltd",
     "text": "Please find  attached  copy of board resolution approving buy back  and Public Announcement.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-07T11:45:51.962889",
-    "company": "Panama Petrochem Limited",
-    "text": "Panama Petrochem Limited has informed the Exchange about public Announcement - Buyback of Shares",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-07T11:45:51.419210",
-    "company": "Panama Petrochem Limited",
-    "text": "Panama Petrochem Limited has informed the Exchange about Buyback",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-07T11:31:23.908620",
-    "company": "Sattrix Information Security Ltd",
-    "text": "[Value: RS 55 LAKH (VIA NEWS)] The company is pleased to announce the receipt of order from one of the multinational cyber security company.",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
