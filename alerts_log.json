@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-14T20:16:01.623997",
+    "company": "Alldigi Tech Limited",
+    "text": "Alldigi Tech Limited has informed the Exchange about Submission of Letter of Offer for Buyback of Equity Shares",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-14T20:16:00.007250",
+    "company": "ACME Solar Holdings Ltd",
+    "text": "Update on commissioning of Battery Energy Storage Systems (BESS) Project",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-14T20:15:59.415499",
+    "company": "Alldigi Tech Ltd",
+    "text": "Submission of Letter of Offer for Buyback of Equity Shares of the Company by way of tender offer from existing shareholders.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-14T19:16:00.604505",
     "company": "Gloster Limited",
     "text": "Gloster Limited has informed the Exchange about Amalgamation/Merger",
@@ -1900,27 +1921,6 @@
     "date": "2026-12-07T15:01:07.802139",
     "company": "AvenuesAI Ltd",
     "text": "Press Release titled \"AvenuesAI Secures Rs. 90 Crore International Contract for AI-Powered Transaction Intelligence and Enterprise Solutions\", issued by the Company.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-07T14:45:51.048810",
-    "company": "Asgard Alcobev Ltd",
-    "text": "Outcome of the Board meeting for approval of proposed expansion plan of the Company",
-    "categories": "Capacity/Expansion",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-07T14:15:54.693537",
-    "company": "Panama Petrochem Limited",
-    "text": "Panama Petrochem Limited has informed the Exchange about Buyback",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-07T14:15:53.115427",
-    "company": "Novus Loyalty Ltd",
-    "text": "[Value: 96.52 CRORE (VIA NEWS)] Service agreement with Sarswat cO- Operative  Bank Limited",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
