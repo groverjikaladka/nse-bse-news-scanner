@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14T20:31:36.343845",
+    "company": "JK Cement Limited",
+    "text": "JK Cement Limited has informed the Exchange regarding 'Update on the incident at the Greenfield Project Site in Jaisalmer, Rajasthan'.",
+    "categories": "Capacity/Expansion",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-14T20:31:34.138925",
+    "company": "JK Cement Ltd",
+    "text": "Please find enclosed herewith the intimation.",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-14T20:16:01.623997",
     "company": "Alldigi Tech Limited",
     "text": "Alldigi Tech Limited has informed the Exchange about Submission of Letter of Offer for Buyback of Equity Shares",
@@ -1900,27 +1914,6 @@
     "date": "2026-12-07T15:31:24.708612",
     "company": "Atishay Ltd",
     "text": "Award of Work Order from Directorate of Economics and Statistics, Government of Chhattisgarh, for Digitization of Vital Records and Document Management System Software, Order Value Rs. 11.82 Crores",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-07T15:01:09.414064",
-    "company": "AvenuesAI Limited",
-    "text": "AvenuesAI Limited has informed the Exchange regarding a Press Release dated December 07, 2026, titled \"AvenuesAI Secures Rs. 90 Crore International Contract for AI-Powered Transaction Intelligence and Enterprise Solutions\".",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-07T15:01:08.371844",
-    "company": "Ahluwalia Contracts (India) Ltd",
-    "text": "Recent Award of Rs. 252 Crores",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-07T15:01:07.802139",
-    "company": "AvenuesAI Ltd",
-    "text": "Press Release titled \"AvenuesAI Secures Rs. 90 Crore International Contract for AI-Powered Transaction Intelligence and Enterprise Solutions\", issued by the Company.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
