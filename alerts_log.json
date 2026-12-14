@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-14T19:01:27.952012",
+    "company": "Medplus Health Services Ltd",
+    "text": "Closure of BuyBack with effect from December 14,2026",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-14T19:01:27.234754",
+    "company": "Lalithaa Jewellery Mart Ltd",
+    "text": "Scheme of Amalgamation of wholly owned subsidiary companies namely Centigrade Apparels Private Limited and Asita Jewellery Manufacturing Private Limited with Lalithaa Jewellery Mart Limited",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-14T19:01:26.377177",
+    "company": "UltraTech Cement Ltd",
+    "text": "Capacity Expansion",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-14T18:45:56.958534",
     "company": "UP Hotels Ltd",
     "text": "Outcome of the board meeting held on 14.12.2026 is enclosed",
@@ -1894,13 +1915,6 @@
     "company": "Desco Infratech Ltd",
     "text": "Purchase Order received from Torrent Gas Limited amounting to approximately 13.84 Million",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-07T13:31:18.650977",
-    "company": "Resonance Specialties Ltd-$",
-    "text": "Amalgamation of Makers Laboratories Limited with Resonance Specialties Limited",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
