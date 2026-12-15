@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15T18:31:39.763106",
+    "company": "Skipper Ltd",
+    "text": "[Value: 1,143 CRORE (VIA NEWS)] Please find enclosed.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-15T18:31:38.517480",
+    "company": "GPT Infraprojects Ltd",
+    "text": "[Value: RS. 120.95 CRORE (VIA NEWS)] Please find enclosed herewith Press Release on contract win by Alcon Builders and Engineers Private Limited, a wholly owned subsidiary of the Company",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-15T17:46:23.474899",
     "company": "Pearl Global Industries Ltd",
     "text": "[Value: 950 CRORE (VIA NEWS)] Please find attached disclosure regarding further investment in wholly owned subsidiary in Singapore and dilution of indirect shareholding.",
@@ -1950,20 +1964,6 @@
     "company": "Torrent Power Ltd",
     "text": "Execution of JV agreement",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T13:01:14.186523",
-    "company": "Juniper Green Energy Limited",
-    "text": "Juniper Green Energy Limited has informed the Exchange about commissioning of Wind Solar Hybrid Power Project",
-    "categories": "Capacity/Expansion",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-08T13:01:12.773795",
-    "company": "Juniper Green Energy Ltd",
-    "text": "Update on commissioning of Wind Solar Hybrid Power Project",
-    "categories": "Capacity/Expansion",
     "source": "BSE"
   }
 ]
