@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15T22:16:46.993015",
+    "company": "Choksi Asia Ltd",
+    "text": "Outcome of Board Meeting - Choksi Asia Limited to make strategic investment in Oserix S.A., Belgium.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-15T22:16:46.152204",
+    "company": "Choksi Asia Ltd",
+    "text": "Press Release - Choksi Asia Limited to make strategic investment in Oserix S.A. Belgium.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-15T21:16:00.595034",
     "company": "Deep Industries Ltd",
     "text": "Intimation for Press Release",
@@ -1971,20 +1985,6 @@
     "company": "Prozone Realty Ltd",
     "text": "We wish to inform you that as per the requirements of Securities and Exchange Board of India (Buy-Back of Securities) Regulations, 2018, as amended, the Company has sent the intimation of the open market buyback offer to the members on December 8, 2026, through electronic mode, whose email addresses are registered with the Company or MUFG Intime India Private Limited (Formerly Known as Link Intime India Private Limited)Registrar and Transfer Agent of the Company, or the Depositories.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T16:45:55.669661",
-    "company": "Supriya Lifescience Ltd",
-    "text": "Communication to Shareholders regarding Buyback of Equity Shares of the Company",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T16:45:55.190490",
-    "company": "Oneindig Technologies Ltd",
-    "text": "[Value: 2.00 CRORE (VIA NEWS)] Reciept of Letter of Award issued from Solar Corporation of India Limited (SECI).",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
