@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15T16:31:37.695860",
+    "company": "Cranex Ltd",
+    "text": "Enclosed herewith is the intimation regarding the receipt of a Purchase Order (PO) for new order valued at approximately Rs. 2,71,40,000/- for manufacturing and supply of EOT Cranes.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-15T16:31:36.945332",
+    "company": "Prozone Realty Ltd",
+    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Tuesday, December 15, 2026",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-15T16:02:03.960635",
     "company": "Zee Entertainment Enterprises Limited",
     "text": "Zee Entertainment Enterprises Limited has informed the Exchange about post Buyback Public Announcement for Buyback of Equity Shares",
@@ -1908,27 +1922,6 @@
     "company": "Shayona Engineering Ltd",
     "text": "[Value: RS. 82.48 LAKH (VIA NEWS)] Intimation of Receipt of Order",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T11:01:14.266103",
-    "company": "P N Gadgil Jewellers Limited",
-    "text": "P N Gadgil Jewellers Limited has informed the Exchange regarding 'Q3 FY 2026-27   Retail Store Expansion Plan'.",
-    "categories": "Capacity/Expansion",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-08T11:01:10.806891",
-    "company": "Siyaram Recycling Industries Ltd",
-    "text": "[Value: 2.64 CRORE (VIA NEWS)] Attached herewith Order recieved from Anurag Impex",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T11:01:09.817163",
-    "company": "P N Gadgil Jewellers Ltd",
-    "text": "Q3 FY 2026-27 - Retail Store Expansion Plan",
-    "categories": "Capacity/Expansion",
     "source": "BSE"
   }
 ]
