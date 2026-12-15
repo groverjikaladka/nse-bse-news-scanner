@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-15T15:46:02.739665",
+    "company": "Waaree Energies Limited",
+    "text": "Waaree Energies Limited has informed the Exchange about Commissioning of its Solar Power Facility.",
+    "categories": "Capacity/Expansion",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-15T15:46:02.227180",
+    "company": "Sical Logistics Limited",
+    "text": "[Value: 5.85 CRORE (VIA NEWS)] Sical Logistics Limited has informed the Exchange about receipt of Letter of Acceptance",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-15T15:45:59.752832",
+    "company": "Waaree Energies Ltd",
+    "text": "Intimation about Commissioning of Solar Power Facility.",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-15T15:45:59.227169",
+    "company": "Sical Logistics Ltd",
+    "text": "[Value: 5.85 CRORE (VIA NEWS)] Sical Logistics Limited has informed the exchange about the receipt of Letter of Acceptance.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-15T14:31:46.466910",
     "company": "Pace Digitek Limited",
     "text": "Pace Digitek Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"Pace Digitek Secures Rs.1,074 Crore Order from Coal India Limited for 187.5 MW / 750 MWh Standalone BESS Project in Telangana\".",
@@ -1887,20 +1915,6 @@
     "company": "P N Gadgil Jewellers Ltd",
     "text": "Q3 FY 2026-27 - Retail Store Expansion Plan",
     "categories": "Capacity/Expansion",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T10:16:02.196771",
-    "company": "GK Energy Limited",
-    "text": "GK Energy Limited has informed the exchange that the Company has received a Letter of Intent from Jaipur Vidyut Vitran Nigam Limited for Procurement of Standalone Decentralized Battery Energy Storage Systems (BESS). The total value of order is Rs. 38.84 Crores (inclusive of GST).",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-08T10:16:00.400137",
-    "company": "GK Energy Ltd",
-    "text": "GK Energy Limited has informed the exchange that the Company has received a Letter of Intent from Jaipur Vidyut Vitran Nigam Limited for Procurement of Standalone Decentralized Battery Energy Storage Systems (BESS). The total value of order is Rs. 38.84 Crores (inclusive of GST).",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
