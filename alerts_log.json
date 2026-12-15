@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-15T17:46:23.474899",
+    "company": "Pearl Global Industries Ltd",
+    "text": "[Value: 950 CRORE (VIA NEWS)] Please find attached disclosure regarding further investment in wholly owned subsidiary in Singapore and dilution of indirect shareholding.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-15T17:46:22.470863",
+    "company": "Novus Loyalty Ltd",
+    "text": "[Value: 96.52 CRORE (VIA NEWS)] Award of order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-15T17:46:21.408561",
+    "company": "Bluechip Tex Industries Ltd",
+    "text": "Newspaper Advertisement Notice to All Eligible shareholders-Dispatch of the Letter of Offer and Tender Forms dated December 11, 2026, in connection with the Buyback of Equity Shares",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-15T17:31:40.680866",
     "company": "Supriya Lifescience Ltd",
     "text": "Report on daily buyback of Equity Shares.",
@@ -1943,20 +1964,6 @@
     "company": "Juniper Green Energy Ltd",
     "text": "Update on commissioning of Wind Solar Hybrid Power Project",
     "categories": "Capacity/Expansion",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-08T12:15:54.918049",
-    "company": "The Ramco Cements Limited",
-    "text": "The Ramco Cements Limited has informed the Exchange about the receipt of certified true copy of the order from the Honourable National Company Law Tribunal, Chennai Bench in the matter of the Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limited",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-08T12:15:53.718504",
-    "company": "The Ramco Cements Ltd",
-    "text": "Receipt of certified true copy of the order from the Honourable National Company Law Tribunal, Chennai Bench in the matter of the Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limited",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
