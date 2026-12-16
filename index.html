@@ -46,15 +46,15 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 16 Dec 2026, 11:15 AM IST</span>
+<span class="updated">Last updated: 16 Dec 2026, 11:31 AM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">276</div>
+<div class="stat-value">279</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
-<div class="stat-value">120</div>
+<div class="stat-value">121</div>
 <div class="stat-label">Order Wins / Contracts</div>
 </div>
 <div class="stat" onclick="filterBy('Drug')" id="stat-drug">
@@ -62,7 +62,7 @@ tr.hidden { display: none; }
 <div class="stat-label">Regulatory / Drug</div>
 </div>
 <div class="stat" onclick="filterBy('M&A')" id="stat-ma">
-<div class="stat-value">108</div>
+<div class="stat-value">110</div>
 <div class="stat-label">M&A / Corporate</div>
 </div>
 </div>
@@ -74,7 +74,27 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="Order/MoU/Contract">
+<tbody id="table-body"><tr data-category="M&A/Corporate Action">
+<td class="date">16 Dec 2026, 11:31 AM</td>
+<td class="company">Inventurus Knowledge Solutions Limited</td>
+<td class="text">Inventurus Knowledge Solutions Limited has informed the Exchange about (i) Merger of Healthland Holding Inc. and Healthland, Inc., wholly owned step-down subsidiaries with and into TruBridge, Inc., a wholly owned step-down subsidiary and (ii) Merger of iNetXperts, Corp., wholly owned step-down subsi...</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">NSE</span></td>
+</tr><tr data-category="Order/MoU/Contract">
+<td class="date">16 Dec 2026, 11:31 AM</td>
+<td class="company">Nitin Fire Protection Industries Ltd</td>
+<td class="text">We wish to inform that Nitin Fire Protection has received a purchase order for providing fire protection solutions for an upcoming data Centre project.</td>
+<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
+<td class="date">16 Dec 2026, 11:31 AM</td>
+<td class="company">Inventurus Knowledge Solutions Ltd</td>
+<td class="text">Enclosed is intimation with respect to:
+1. Merger of Healthland Holding Inc. and Healthland Inc. with Trubridge Inc.
+2. Merger of iNetXperts, Corp. with Trubridge Inc.</td>
+<td><span class="badge" style="background:#f59e0b">M&A/Corporate Action</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Order/MoU/Contract">
 <td class="date">16 Dec 2026, 10:45 AM</td>
 <td class="company">Pace Digitek Ltd</td>
 <td class="text">[Value: 1,074 CRORE (VIA NEWS)] Lineage Power Pvt Ltd (Material Subsidiary) received the order.</td>
