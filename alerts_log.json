@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-16T15:46:23.210264",
+    "company": "Medplus Health Services Limited",
+    "text": "Post-Buyback public announcement regarding Buyback of Equity Shares",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-16T15:46:22.696265",
+    "company": "Hindalco Industries Limited",
+    "text": "[Value: 136.29 CR (VIA NEWS)] Hindalco Industries Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in Madhya Pradesh, India\".",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-16T15:46:19.752312",
+    "company": "Alldigi Tech Ltd",
+    "text": "Newspaper Advertisement on Dispatch of Letter of Offer and Tender Forms for Buyback",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-16T15:46:19.220855",
+    "company": "Tata Motors Passenger Vehicles Ltd",
+    "text": "[Value: 4,000 CRORE (VIA NEWS)] Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we are enclosing herewith  a Press Release titled ''Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand''.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-16T15:46:18.324030",
+    "company": "Agribio Spirits Ltd",
+    "text": "Merger Update- Newspaper Publication",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-16T15:46:17.791056",
+    "company": "Medplus Health Services Ltd",
+    "text": "Post-Buyback Public Announcement regarding Buyback of Equity Shares",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-16T15:46:17.256766",
+    "company": "Oricon Enterprises Ltd-$",
+    "text": "Postal Ballot Notice to Shareholders for approving Promoter reclassification, Buyback and Alteration of Memorandum of Association of the Company.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-16T15:46:16.734034",
+    "company": "Hindalco Industries Ltd",
+    "text": "Please find enclosed herewith Press Release titled ''Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in Madhya Pradesh, India''",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-16T14:01:55.975972",
     "company": "RGF Capital Markets Ltd",
     "text": "Pursuant to Regulation 30 of SEBI (LODR) Regulations 2015, we are enclosing herewith copies of newspaper publications dated  December 16, 2026 regarding the of Delisting of equity shares from the Calcutta Stock Exchange Limited",
@@ -1971,41 +2027,6 @@
     "company": "Allcargo Terminals Ltd",
     "text": "Disclosure under Regulation 30- Administrative Warning Letter received from SEBI",
     "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-09T10:01:12.289341",
-    "company": "Kellton Tech Solutions Limited",
-    "text": "Kellton Tech Solutions Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"Press Release - Kellton Moves into AI Infrastructure with Dedicated GPU Investment through Strategic Partnership with ESDS, Launches Kellton Private AI Inference for Regulated Enterprises\".",
-    "categories": "Partnership/Certification",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-09T09:31:20.443008",
-    "company": "Magellanic Cloud Limited",
-    "text": "Magellanic Cloud Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \" Press Release  Magellanic Cloud Limited Secures Purchase Order Worth &#8377;3.39 Crore (Inclusive of GST) from Webfil Limited\".",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-09T09:31:19.297015",
-    "company": "Magellanic Cloud Ltd",
-    "text": "Magellanic Cloud Limited secures Purchase Order worth Rs 3.39 Crore (Inclusive of GST) from Webfil Limited",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-09T09:15:58.189859",
-    "company": "Magellanic Cloud Limited",
-    "text": "Magellanic Cloud Limited Secures Purchase Order Worth &#8377;3.39 Crore (Inclusive of GST) from Webfil Limited",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-09T09:15:56.493872",
-    "company": "Magellanic Cloud Ltd",
-    "text": "[Value: 3.49 CRORE (VIA NEWS)] Attached Herewith the Intimation",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
