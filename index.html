@@ -46,19 +46,19 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 16 Dec 2026, 07:08 PM IST</span>
+<span class="updated">Last updated: 16 Dec 2026, 07:17 PM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">309</div>
+<div class="stat-value">312</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
-<div class="stat-value">132</div>
+<div class="stat-value">133</div>
 <div class="stat-label">Order Wins / Contracts</div>
 </div>
 <div class="stat" onclick="filterBy('Drug')" id="stat-drug">
-<div class="stat-value">16</div>
+<div class="stat-value">17</div>
 <div class="stat-label">Regulatory / Drug</div>
 </div>
 <div class="stat" onclick="filterBy('M&A')" id="stat-ma">
@@ -74,7 +74,25 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="M&A/Corporate Action">
+<tbody id="table-body"><tr data-category="Order/MoU/Contract">
+<td class="date">16 Dec 2026, 07:17 PM</td>
+<td class="company">Manaksia Coated Metals & Industries Limited</td>
+<td class="text">Manaksia Coated Metals & Industries Limited has informed the Exchange regarding a press release dated December 16, 2026, titled "MCMIL signs MoU with the Government of Gujarat for proposed investment of Rs. 545 Cr towards expansion of its value-added steel business".</td>
+<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
+<td><span class="source">NSE</span></td>
+</tr><tr data-category="Partnership/Certification">
+<td class="date">16 Dec 2026, 07:16 PM</td>
+<td class="company">Rose Merc Ltd</td>
+<td class="text">Intimation pursuant to an amended and restated Collaboration Agreement in supersession and replacement of the Erstwhile Collaboration Agreement.</td>
+<td><span class="badge" style="background:#64748b">Partnership/Certification</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="Litigation/Regulatory Action">
+<td class="date">16 Dec 2026, 07:16 PM</td>
+<td class="company">TeamLease Services Ltd</td>
+<td class="text">TeamLease: Conclusion of proceedings with NIL observations in respect of the Show Cause Notice received from the Department of Commercial Taxes, Government of Karnataka.</td>
+<td><span class="badge" style="background:#ef4444">Litigation/Regulatory Action</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
 <td class="date">16 Dec 2026, 07:08 PM</td>
 <td class="company">Andhra Cements Limited</td>
 <td class="text">Notice Convening The Meeting Of  Unsecured Creditors to be held on 21st January ,2027 at 2:30 PM, Pursuant To The Order Passsed By Hon''ble NCLT,Hyderabad Bench In Respect Of Scheme Of Amalgamation Of Andhra Cements Limited(Transferor Company) With Sagar Cements Limited (Transferee Company).</td>
