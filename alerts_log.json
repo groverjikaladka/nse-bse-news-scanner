@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-17T18:46:04.624331",
+    "company": "Orient Cement Limited",
+    "text": "Orient Cement Limited has informed the exchange regarding Sanction of Scheme of Amalgamation of Orient Cement limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\").",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-17T18:46:02.927965",
+    "company": "Orient Cement Ltd",
+    "text": "Orient Cement Limited has informed the exchange regarding Sanction of Scheme of Amalgamation of Orient Cement limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\").",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-17T18:46:02.296831",
+    "company": "Updater Services Ltd",
+    "text": "[Value: 12.67 CRORE (VIA NEWS)] Announcement under Regulation 30 (LODR) - Award_of_Order_Receipt_of _Order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-17T18:46:01.116507",
+    "company": "Ambuja Cements Ltd",
+    "text": "Ambuja Cements Limited has informed the exchange regarding Sanction of Scheme of Amalgamation of Orient Cement Limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\")",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-17T18:31:43.226679",
     "company": "Paluck Technologies Ltd",
     "text": "Business Updates",
@@ -2314,13 +2342,6 @@
     "company": "Sukhjit Starch & Chemicals Ltd-$",
     "text": "Letter of Offer for Buyback of Equity Shares",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-10T13:15:51.594698",
-    "company": "Om Power Transmission Ltd",
-    "text": "[Value: 73.18 CRORE (VIA NEWS)] Intimation of receipt of Notification of Award from NTPC Renewable Energy Limited",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
