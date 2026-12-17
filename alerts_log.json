@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-17T18:31:43.226679",
+    "company": "Paluck Technologies Ltd",
+    "text": "Business Updates",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-17T18:31:41.464400",
+    "company": "Inland Printers Ltd",
+    "text": "This is to inform you that the name of the Company is changed pursuant to Scheme of Amalgamation with Parthiv Corporate Advisory Pvt Ltd and a new certificate of incorporation pursuant to change of name under Regulation 29 of the Companies (Incorporation) Rules,2014 has been received from Ministry of Corporate Affairs.\r\nThe company is in process to make the application to BSE in consequnce of Change of name along with the listing application for issue of new shares arised out of the said scheme ",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-17T18:31:40.645726",
+    "company": "Vikran Engineering Ltd",
+    "text": "[Value: 150 CRORE (VIA NEWS)] Intimation of Pledge of shares of Wholly-Owned Subsidiary",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-17T18:31:39.395012",
+    "company": "Dalmia Bharat Ltd",
+    "text": "Please find attached Daily Buyback Report.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-17T18:15:57.535055",
     "company": "Cubical Financial Services Ltd",
     "text": "[Value: 12.78 CRORE (VIA NEWS)] Intimation under Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015- Execution of Memorandum of Understanding with AVL Electric Vehicles Private Limited",
@@ -2292,13 +2320,6 @@
     "date": "2026-12-10T13:15:51.594698",
     "company": "Om Power Transmission Ltd",
     "text": "[Value: 73.18 CRORE (VIA NEWS)] Intimation of receipt of Notification of Award from NTPC Renewable Energy Limited",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-10T13:01:13.775004",
-    "company": "June Industries Ltd",
-    "text": "[Value: RS 1,614 CRORE (VIA NEWS)] Execution of Memorandum of Understanding (MoU) with June Enterprises Private Limited",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
