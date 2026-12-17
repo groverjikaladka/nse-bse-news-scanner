@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-17T19:01:26.198075",
+    "company": "Ambuja Cements Limited",
+    "text": "Ambuja Cements Limited has informed the exchange regarding Sanction of Scheme of Amalgamation of Orient Cement Limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\")",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-17T19:01:24.077962",
+    "company": "Chiraharit Ltd",
+    "text": "We wish to inform the Exchange that we have received a Purchase Order from XEMX Amaravati Private Limited for Supply, Installation, Supervision and Commissioning of 17 Agitators for Digestors and Tanks.",
+    "categories": "Order/MoU/Contract, Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-17T19:01:22.095646",
+    "company": "Chiraharit Ltd",
+    "text": "We wish to inform the Exchange that the Company has received a Purchase Order from XEMX Amaravati Private Limited for Civil, Structural and Site Development Works or 10 TPD CBG Project.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-17T18:46:04.624331",
     "company": "Orient Cement Limited",
     "text": "Orient Cement Limited has informed the exchange regarding Sanction of Scheme of Amalgamation of Orient Cement limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\").",
@@ -2328,20 +2349,6 @@
     "company": "Sattrix Information Security Ltd",
     "text": "[Value: 4.36 CRORE (VIA NEWS)] The company has secured an order from one of the leading pharmaceutical company.",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-10T13:31:23.241395",
-    "company": "Sukhjit Starch & Chemicals Limited",
-    "text": "Sukhjit Starch & Chemicals Limited has informed the Exchange about the Letter of Offer for the Buyback.",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-10T13:31:21.861162",
-    "company": "Sukhjit Starch & Chemicals Ltd-$",
-    "text": "Letter of Offer for Buyback of Equity Shares",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
