@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-17T15:46:13.874512",
+    "company": "ICICI Bank Ltd",
+    "text": "In continuation to the disclosure filed by the Bank on May 18, 2026, we take note of the email from our subsidiary, ICICI Life Insurance Limited (ICICI Life), received by us today, with respect to the approval accorded by Insurance Regulatory and Development Authority of India (IRDAI), vide its letter dated December 16, 2026, for the re-classification of Prudential Corporation Holdings Limited from Promoter to Investor of ICICI Life under Regulation 14 of the IRDAI (Registration, Capital Structu",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-17T14:46:18.284299",
     "company": "Borana Weaves Limited",
     "text": "Borana Weaves Limited has informed the Exchange regarding 'Intimation of commissioning of the First WTG Location'.",
@@ -2237,13 +2244,6 @@
     "company": "Aurobindo Pharma Ltd",
     "text": "Intimation of successful completion of Pre-approval Inspection (PAI) by US FDA at Unit - IV of APL Healthcare Limited, a wholly owned subsidiary of the Company.",
     "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-10T10:15:51.762450",
-    "company": "Mini Diamonds India Ltd",
-    "text": "Receipt of significant domestic order for cut and polished lab-grown diamonds amounting to Rs. 14.50 Crores from Aura Diamond",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
