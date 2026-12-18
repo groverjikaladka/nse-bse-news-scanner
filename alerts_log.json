@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-18T19:01:22.719757",
+    "company": "Panorama Studios International Ltd",
+    "text": "As Per Attachment",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-18T19:01:22.190981",
+    "company": "Valecha Engineering Ltd-$",
+    "text": "[Value: 191.22 CRORE (VIA NEWS)] Clarification / Reply with respect to announcement dated November 24, 2026 regarding CIT (Appeal) Order for AY 2024-25",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-18T19:01:21.272161",
+    "company": "Ugro Capital Ltd",
+    "text": "Pronouncement of the NCLT order approving the Scheme of Amalgamation between Profectus Capital Private Limited with Ugro Capital Limited",
+    "categories": "M&A/Corporate Action, Financial/Results",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-18T18:31:41.273843",
     "company": "ACC Limited",
     "text": "ACC Limited has informed the exchange regarding the Sanction of Scheme of Amalgamation of ACC Limited (Amalgamating Company or Company) with Ambuja Cements Limited (Amalgamated Company)",
@@ -2392,12 +2413,5 @@
     "text": "NBCC (India) Limited has informed the Exchange regarding 'Update in the matter of Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and Creditors: Fixation of date of hearing by MCA, i.e. December 21, 2026 (Monday)'.",
     "categories": "M&A/Corporate Action",
     "source": "NSE"
-  },
-  {
-    "date": "2026-12-11T13:16:00.585532",
-    "company": "NBCC (India) Ltd",
-    "text": "NBCC (India) Ltd - 534309 - Update In The Matter Of Scheme Of Arrangement For Merger Between HSCC (India) Limited With NBCC (India) Limited And Their Respective Shareholders And Creditors: Fixation Of Date Of Hearing By MCA, I.E. December 21, 2026 (Monday)",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
   }
 ]
