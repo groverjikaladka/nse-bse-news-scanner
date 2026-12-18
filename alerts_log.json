@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-18T16:46:13.610467",
+    "company": "Bluspring Enterprises Limited",
+    "text": "Bluspring Enterprises Limited has informed the Exchange about Scheme of Amalgamation of wholly-owned subsidiaries of the Company - Order of the Regional Director",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-18T16:46:12.987303",
+    "company": "Bharat Petroleum Corporation Limited",
+    "text": "Bharat Petroleum Corporation Limited has informed the Exchange about the Show cause notice received",
+    "categories": "Litigation/Regulatory Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-18T16:46:12.358314",
+    "company": "Cohance Lifesciences Limited",
+    "text": "Cohance Lifesciences Limited has informed the Exchange about Update on USFDA Inspection for Company s API manufacturing facility at Jaggaiahpet",
+    "categories": "Regulatory/Drug Approval",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-18T16:46:10.732010",
+    "company": "Bluspring Enterprises Ltd",
+    "text": "Confirmation Order of Regional Director on the Scheme of Amalgamation of wholly-owned subsidiaries of the Company.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-18T16:46:10.068039",
+    "company": "Cohance Lifesciences Ltd",
+    "text": "Update on USFDA Inspection for Company`s API manufacturing facility at Jaggaiahpet",
+    "categories": "Regulatory/Drug Approval",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-18T16:31:40.509054",
     "company": "Interarch Building Solutions Limited",
     "text": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015   Conclusion of GST proceedings with NIL demand, regarding the Show Cause Notice in Form GST DRC-01 issued under Section 73 of the Central Goods and Services Tax Act, 2017 read with the Punjab Goods and Services Tax Act, 2017 for FY 2022-23.",
@@ -2229,13 +2264,6 @@
     "date": "2026-12-11T12:31:28.950021",
     "company": "Sancode Technologies Ltd",
     "text": "Please find attached disclosure for Signing of Memorandum of Understanding between Sancode Semi Private Limited, Subsidiary of the Company and the Government of Odisha.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-11T11:15:48.117185",
-    "company": "RailTel Corporation of India Ltd",
-    "text": "New Order Received",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
