@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-18T18:31:41.273843",
+    "company": "ACC Limited",
+    "text": "ACC Limited has informed the exchange regarding the Sanction of Scheme of Amalgamation of ACC Limited (Amalgamating Company or Company) with Ambuja Cements Limited (Amalgamated Company)",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-18T18:31:40.637046",
+    "company": "Ambuja Cements Limited",
+    "text": "Ambuja Cements Limited has informed the Exchange regarding Sanction of Scheme of Amalgamation of ACC Limited (\"Amalgamating Company\") with Ambuja Cements Limited (\"Amalgamated Company\" or \"Company\").",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-18T18:31:39.084085",
+    "company": "Nitin Fire Protection Industries Ltd",
+    "text": "We wish to inform you that Nitin Fire Protection Industries Limited has received a purchase order for undertaking hydrotesting of clean agent fire suppression cylinders, received through the other critical infrastructure projecs.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-18T18:31:38.434293",
+    "company": "Ambuja Cements Ltd",
+    "text": "Ambuja Cements Limited has informed the exchange regarding Sanction of Scheme of Amalgamation of ACC Limited (\"Amalgamating Company\") with Ambuja Cements Limited (\"Amalgamated Company\" or \"Company\").",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-18T18:16:03.832088",
     "company": "Airfloa Rail Technology Ltd",
     "text": "Airfloa Rail Technology Limited secures a Letter of Acceptance (LOA) from Rail Coach Factory, Kapurthala, Punjab for a new purchase order of total value-Rs.13.33 Crores",
@@ -2370,27 +2398,6 @@
     "company": "NBCC (India) Ltd",
     "text": "NBCC (India) Ltd - 534309 - Update In The Matter Of Scheme Of Arrangement For Merger Between HSCC (India) Limited With NBCC (India) Limited And Their Respective Shareholders And Creditors: Fixation Of Date Of Hearing By MCA, I.E. December 21, 2026 (Monday)",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-11T13:01:22.512722",
-    "company": "Mangalam Global Enterprise Limited",
-    "text": "Mangalam Global Enterprise Limited has informed the Exchange about the execution of Memorandum of Understanding (MoU) with Gujarat Biotechnology University, Gandhinagar, Gujarat, India, under the  NEAT EVERYDAY  brand.",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-11T13:01:20.491784",
-    "company": "Ras Resorts & Apart Hotels Ltd",
-    "text": "In-Principal Approval Letter received from the Stock Exchange for Voluntary Delisting of the Equity Shares of Ras Resorts And Apart Hotels Limited.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-11T13:01:19.871283",
-    "company": "Mangalam Global Enterprise Ltd",
-    "text": "[Value: 53.55 CRORE (VIA NEWS)] Mangalam Global Enterprise Limited has informed the Exchange about the execution of Memorandum of Understanding (MoU) with Gujarat Biotechnology University, Gandhinagar, Gujarat, India, under the 'NEAT EVERYDAY' brand.",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
