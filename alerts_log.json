@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-19T17:46:05.528983",
+    "company": "RailTel Corporation of India Ltd",
+    "text": "New Order Received",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-19T17:01:21.760598",
     "company": "Venus Pipes & Tubes Limited",
     "text": "Venus Pipes & Tubes Limited has informed the Exchange regarding a press release dated December 19, 2026, titled \"Venus Pipes & Tubes becomes the first Indian stainless steel pipe and tube manufacturer to achieve ISO 19443:2018 certification\".",
@@ -2208,13 +2215,6 @@
     "date": "2026-12-12T12:31:22.102386",
     "company": "Cosmic CRF Ltd",
     "text": "Receipt of Purchase Order worth Rs. 20.95 Lakhs by the subsidiary company M/s N S Engineering Projects Private Limited",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-12T12:15:48.915528",
-    "company": "MBL Infrastructure Ltd",
-    "text": "Update on Arbitration Award",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
