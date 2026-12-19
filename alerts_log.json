@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-19T19:16:02.113183",
+    "company": "AYM Syntex Limited",
+    "text": "AYM Syntex Limited has informed the Exchange regarding cancellation / extinguishment and allotment of equity shares pursuant to the Scheme of Amalgamation sanctioned by the Hon ble National Company Law Tribunal",
+    "categories": "M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-19T19:16:00.847258",
+    "company": "AYM Syntex Ltd",
+    "text": "Intimation regarding allotment of equity shares pursuant to the Scheme of Amalgamation sanctioned by Hon''ble NCLT, Mumbai  Bench.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-19T19:16:00.288376",
+    "company": "AYM Syntex Ltd",
+    "text": "Intimation regarding allotment of equity shares pursuant to the Scheme of Amalgamation sanctioned by Hon''ble NCLT, Mumbai Bench.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-19T19:01:20.334779",
     "company": "AYM Syntex Limited",
     "text": "AYM Syntex Limited has informed the Exchange regarding Board approval for cancellation / extinguishment and allotment of equity shares pursuant to the Scheme of Amalgamation sanctioned by the Hon ble National Company Law Tribunal",
@@ -2230,13 +2251,6 @@
     "company": "Rubicon Research Ltd",
     "text": "Receipt of EIR from the USFDA for unannounced pre-approval inspection of the company''s manufacturing facility in Pithampur, Madhya Pradesh",
     "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-12T13:31:25.829836",
-    "company": "Century Extrusions Ltd",
-    "text": "Commencement of operations of new Extrusion Press under Brownfield Expansion Project at the existing Kharagpur Plant.",
-    "categories": "Capacity/Expansion",
     "source": "BSE"
   }
 ]
