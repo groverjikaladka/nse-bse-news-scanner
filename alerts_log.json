@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-21T17:16:09.333456",
+    "company": "Digjam Limited",
+    "text": "Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
+    "categories": "Order/MoU/Contract, M&A/Corporate Action",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-21T17:16:06.739236",
+    "company": "Digjam Ltd",
+    "text": "Receipt of Order of the Hon''ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
+    "categories": "Order/MoU/Contract, M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-21T17:16:05.667735",
+    "company": "DCW Ltd",
+    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Monday, December 21, 2026",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-21T17:01:25.059998",
     "company": "Digjam Limited",
     "text": "Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
@@ -2392,12 +2413,5 @@
     "text": "AXISCADES Technologies Limited has informed the Exchange regarding a press release dated December 14, 2026, titled \"AXISCADES and Stahlkontor sign MoU on strategic cooperation in aerospace\".",
     "categories": "Order/MoU/Contract",
     "source": "NSE"
-  },
-  {
-    "date": "2026-12-14T11:45:52.033374",
-    "company": "Pace Digitek Ltd",
-    "text": "[Value: 2,691 CRORE (VIA NEWS)] Intimation of receipt of the order.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
   }
 ]
