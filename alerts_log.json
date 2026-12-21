@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21T17:46:07.707909",
+    "company": "Supriya Lifescience Ltd",
+    "text": "Daily report on Buyback is enclosed.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-21T17:46:07.085490",
+    "company": "Sudarshan Chemical Industries Ltd",
+    "text": "Sudarshan Chemical Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 24/12/2026 ,inter alia, to consider and approve Proposal of Buyback of fully paid up equity shares of the Company and matters related thereto",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-21T17:31:33.355329",
     "company": "Jenburkt Pharmaceuticals Ltd",
     "text": "Board Resolution for Buyback of Equity Shares of the Company.",
@@ -2405,13 +2419,6 @@
     "company": "Great Eastern Shipping Company Ltd",
     "text": "Please find enclosed copies of the post-buyback public announcement advertisement pertaining to closure of buyback.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-14T12:15:53.578837",
-    "company": "East India Drums and Barrels Manufacturing Ltd",
-    "text": "Receipt of Work Order from Indian Army, Ministry of Defense, Government of India- Jaisalmer",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
