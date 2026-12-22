@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-22T19:46:04.590437",
+    "company": "Zydus Lifesciences Ltd",
+    "text": "Termination of joint venture agreement and acquisition of shares of the joint venture company",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-22T19:16:10.028057",
     "company": "Asian Energy Services Limited",
     "text": "Asian Energy Services Limited has informed the Exchange regarding Outcome of Board Meeting held on December 22, 2026 pursuant to the Scheme of Merger.",
@@ -2357,26 +2364,5 @@
     "text": "Pace Digitek Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"Pace Digitek Secures Rs.1,074 Crore Order from Coal India Limited for 187.5 MW / 750 MWh Standalone BESS Project in Telangana\".",
     "categories": "Order/MoU/Contract",
     "source": "NSE"
-  },
-  {
-    "date": "2026-12-15T14:01:44.873388",
-    "company": "Advait Energy Transitions Ltd",
-    "text": "[Value: 134.62 CRORE (VIA NEWS)] Order received from Ducab Aluminium Company LLC.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-15T14:01:44.068788",
-    "company": "Advait Energy Transitions Ltd",
-    "text": "[Value: 134.62 CRORE (VIA NEWS)] Order received from Ducab Aluminium Company LLC.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-15T14:01:43.008788",
-    "company": "GPT Infraprojects Ltd",
-    "text": "[Value: 120.95 CRORE (VIA NEWS)] Please find enclosed herewith Press Release on contract win by Alcon Builders and Engineers Private Limited, a Wholly owned subsidiary of the Company.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
   }
 ]
