@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-22T17:45:59.578400",
+    "company": "Supriya Lifescience Ltd",
+    "text": "Daily reporting of Buyback of Shares is enclosed.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-22T17:45:59.020151",
+    "company": "NBCC (India) Ltd",
+    "text": "[Value: 207 CRORE (VIA NEWS)] As per attached Intimation",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-22T17:45:58.116642",
+    "company": "Nanta Tech Ltd",
+    "text": "[Value: RS. 16.05 LAKH (VIA NEWS)] Memorandum of Understanding is executed between Nanta Tech Limited and Sales India Private Limited",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-22T17:02:03.198356",
     "company": "Prozone Realty Ltd",
     "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Tuesday, December 22, 2026",
@@ -2320,27 +2341,6 @@
     "date": "2026-12-15T12:31:30.046038",
     "company": "Crystal Crop Protection Ltd",
     "text": "[Value: 1,700 CRORE (VIA NEWS)] Crystal Crop Protection Limited has informed the Exchange about Agreements",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-15T12:15:52.297528",
-    "company": "Bondada Engineering Ltd",
-    "text": "[Value: INR 81.60 CRORE (VIA NEWS)] Intimation of awarding of orders",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-15T11:46:08.985886",
-    "company": "Sahajanand Medical Technologies Ltd",
-    "text": "[Value: 475 CRORE (VIA NEWS)] Receipt of an order for Vascular Concepts Limited (\"VCL\", merged with the Company) from the Office of the Commissioner of Central Tax, Appeal-II, Commissionerate, Bengaluru annulling the Order-in-Original of VCL passed by the Joint Commissioner of the Central Tax, Bangalore North Commissionerate, Bengaluru.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-15T11:46:07.863916",
-    "company": "Shayona Engineering Ltd",
-    "text": "Intimation of receipt of Purchase Order",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
