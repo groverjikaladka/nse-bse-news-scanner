@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-23T16:02:12.791606",
+    "company": "Axis Solutions Ltd",
+    "text": "[Value: 20 CRORE (VIA NEWS)] Receipt of Order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-23T16:02:11.640454",
+    "company": "STL Networks Ltd",
+    "text": "[Value: 50 CRORE (VIA NEWS)] Receipt of Contract",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-23T16:02:10.625568",
+    "company": "Bharat Forge Ltd",
+    "text": "[Value: RS 177.95 CRORE (VIA NEWS)] GST Order received by the Company",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-23T16:02:09.568675",
+    "company": "Cubex Tubings Ltd",
+    "text": "[Value: 4.57 CRORE (VIA NEWS)] Award / Receipt of Order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-23T16:02:08.646129",
+    "company": "Indobell Insulations Ltd",
+    "text": "[Value: 1.09 CR (VIA NEWS)] Agreement with Foreign Entity",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-23T16:02:07.682441",
+    "company": "RailTel Corporation of India Ltd",
+    "text": "New Order Received",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-23T16:02:06.658096",
+    "company": "Prozone Realty Ltd",
+    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Wednesday, December 23, 2026",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-23T12:01:17.718392",
     "company": "Kalpataru Limited",
     "text": "[Value: RS 2995 CRORE (VIA NEWS)] Kalpataru Limited has informed the Exchange about receipt of Order from GST Department by the wholly owned subsidiary   Ananta Landmarks Private Limited",
@@ -2118,27 +2167,6 @@
     "company": "Pace Digitek Ltd",
     "text": "[Value: 1,074 CRORE (VIA NEWS)] Lineage Power Pvt Ltd (Material Subsidiary) received the order.",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T10:31:28.934414",
-    "company": "Shayona Engineering Ltd",
-    "text": "[Value: RS. 30.37 LAKH (VIA NEWS)] Intimation of receipt of Purchase Order",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T10:01:10.178794",
-    "company": "Premier Energies Limited",
-    "text": "Premier Energies Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Premier Energies Strengthens US Growth Strategy through Strategic Investment and Partnership with Heliene Inc USA\".",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-16T10:01:08.764467",
-    "company": "Premier Energies Ltd",
-    "text": "Premier Energies has intimated Stock Exchanges The Press Release regarding- Premier Energies Strengthens US Growth Strategy through Strategic Investment and Partnership with Heliene Inc USA",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
