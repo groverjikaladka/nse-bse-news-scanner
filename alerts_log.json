@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23T23:47:38.394382",
+    "company": "Jubilant Ingrevia Ltd",
+    "text": "[Value: 111.4 CRORE (VIA NEWS)] Strategic Manufacturing Agreement for supply of High Value Specialty Molecule for personal care applications",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-23T21:46:20.281383",
     "company": "ARCL Organics Ltd",
     "text": "[Value: 2,762.5 CRORE (VIA NEWS)] Receipt of the final order dated 22.12.2026 from the Hon''ble High Court at Calcutta regarding disposal of the Tara Properties Litigation.",
@@ -2026,125 +2033,6 @@
     "date": "2026-12-16T18:46:09.897205",
     "company": "Bharat Forge Ltd",
     "text": "[Value: 358 CRORE (VIA NEWS)] GST order received by Wholly Owned Subsidiary",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T18:02:36.572458",
-    "company": "NHPC Limited",
-    "text": "NHPC Limited has informed the Exchange about effective date of Scheme of Amalgamation of Jalpower Corporation Limited with NHPC Limited",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-16T18:02:34.529319",
-    "company": "Aartech Solonics Ltd",
-    "text": "[Value: 1.26 CRORE (VIA NEWS)] Intimation of Receipt of Purchase Order from the Indian Army",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T18:02:33.470829",
-    "company": "NHPC Ltd",
-    "text": "In compliance to Regulation 30 of SEBI LODR, intimation regarding effective date of scheme of amalgamation of Jalpower Corporation Limited with NHPC Limited is submitted. The details is given in the attached letter.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:57.127574",
-    "company": "DCM  Limited",
-    "text": "DCM  Limited has informed the Exchange about Administrative warning letter received from SEBI.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-16T17:31:55.923875",
-    "company": "Hitech Corporation Ltd-$",
-    "text": "In compliance with Regulation 30 please find the notices received from BSE Limited and National Stock Exchange of India Ltd. regarding discontinuation of trading and voluntary delisting of equity shares of the Company.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:55.242424",
-    "company": "DCW Ltd",
-    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Wednesday, December 16, 2026",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:54.556375",
-    "company": "Unichem Laboratories Ltd",
-    "text": "Announcement under Regulation 30 (LODR) USFDA Inspection at Goa formulation facility.",
-    "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:52.563670",
-    "company": "DCM Ltd",
-    "text": "Receipt of Administrative warning letter from SEBI is enclosed",
-    "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:51.773924",
-    "company": "Supriya Lifescience Ltd",
-    "text": "Details of Daily Buyback of Equity Shares of the Company.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:51.009044",
-    "company": "Prozone Realty Ltd",
-    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Wednesday, December 16, 2026",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:50.325414",
-    "company": "Man Infraconstruction Ltd",
-    "text": "Please find enclosed intimation w.r.t. closure of Buyback with effect from the closure of trading hours on December 16, 2026.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T17:31:49.644524",
-    "company": "Dalmia Bharat Ltd",
-    "text": "Please find attached Daily Buyback Report",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T16:31:43.746881",
-    "company": "Sudeep Pharma Limited",
-    "text": "Sudeep Pharma Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Sudeep Advanced Materials Private limited (SAM) (WOS of Sudeep Pharma Limited) Signs MoU Under Government of Gujarat's for Proposed Investment of INR 1,200 Crore Towards Establishment of Battery Materials Manufacturing Facility in Dahej\".",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-16T16:31:43.062853",
-    "company": "Gujarat Mineral Development Corporation Limited",
-    "text": "[Value: 234.60 CRORE (VIA NEWS)] Gujarat Mineral Development Corporation Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"GMDC and GNFC sign MoU\".",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-16T16:31:41.309065",
-    "company": "Sudeep Pharma Ltd",
-    "text": "[Value: 1,200 CRORE (VIA NEWS)] Intimation about signing MOU by Sudeep Advanced Materials Private Limited (WOS for Sudeep pharma Limited) under Government of Gujarat towards Establishment of Battery Materials Manufacturing Facility in Dahej.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T16:31:40.209464",
-    "company": "Gujarat Mineral Development Corporation Ltd",
-    "text": "[Value: 234.60 CRORE (VIA NEWS)] GMDC and GNFC sign MoU",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-16T16:31:39.208931",
-    "company": "Lake Shore Realty Ltd",
-    "text": "[Value: RS 2,000 CR (VIA NEWS)] Please find attached the Intimation on Non-Biding Terms Sheet entered by the Company",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
