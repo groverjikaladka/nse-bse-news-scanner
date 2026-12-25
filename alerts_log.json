@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-25T16:46:22.523020",
+    "company": "Kesar Enterprises Ltd-$",
+    "text": "[Value: 48.41 CRORE (VIA NEWS)] The Board of Directors at their meeting held on 25.12.2026 has approved an itemised sale of assets of the Undertaking on a going concern basis of Sugar Plant, Distillery, Cogen Plant and associated land at Baheri, District Bareilly, U.P. and execution of MOU.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-25T16:46:21.511911",
+    "company": "IOL Chemicals & Pharmaceuticals Ltd",
+    "text": "USFDA Inspection at the Company''s Manufacturing Facility at Barnala, Punjab",
+    "categories": "Regulatory/Drug Approval",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-25T16:46:20.839679",
+    "company": "Mid East Portfolio Management Ltd",
+    "text": "Execution of Strategic Investment, Share Subscription and Shareholders'' Agreement",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-25T16:15:57.603862",
     "company": "Cantabil Retail India Ltd",
     "text": "[Value: 1,000 CRORE (VIA NEWS)] Order received from Haryana State Pollution Control Board, Panchkula granting Suspension/Revocation of the previously issued closure directions of its manufacturing facility located at Plot No. 359,360 & 361, Sector 17, Phase 4B, HSIIDC IE, Bahadurgarh, Haryana - 124507.",
@@ -1908,34 +1929,6 @@
     "company": "PVR Inox Ltd",
     "text": "PVR INOX Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"PVR INOX ENTERS INTO STRATEGIC PARTNERSHIP WITH M3M INDIA GROUP TO BRING 11 PREMIUM CINEMA SCREENS TO NOIDA AND GURUGRAM\".",
     "categories": "Partnership/Certification",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-18T11:15:53.210513",
-    "company": "Sanofi India Limited",
-    "text": "Sanofi India Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015   Update on Show Cause Notice received from GST Authorities dated 28th September 2026",
-    "categories": "Litigation/Regulatory Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-18T11:15:51.483728",
-    "company": "Sanofi India Ltd",
-    "text": "Kindly refer the attachment",
-    "categories": "Litigation/Regulatory Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-18T11:01:26.152195",
-    "company": "Man Infraconstruction Limited",
-    "text": "Man Infraconstruction Limited has informed the Exchange about post Buyback Public Announcement",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-18T11:01:24.330004",
-    "company": "Man Infraconstruction Ltd",
-    "text": "Please find enclosed copies of Post Buyback Public Announcement advertisement pertaining to closure of Buyback.",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
