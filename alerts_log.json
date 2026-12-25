@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25T18:31:29.747853",
+    "company": "Jyoti Ltd-$",
+    "text": "[Value: RS 57.67 CRORE (VIA NEWS)] Receipt of Purchase Order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-25T18:15:57.246309",
     "company": "POCL Enterprises Ltd",
     "text": "Intimation of Newspaper Advertisements with regard to the notice of hearing of Company Petition on January 27, 2027, pursuant to the directions of the Hon''ble NCLT, Chennai, vide order dated December 16, 2026, in connection with the proposed Scheme of Amalgamation of Planetfirst Green Private Limited (Transferor Company) with and into the Company and their respective Shareholders and Creditors.",
@@ -1929,20 +1936,6 @@
     "company": "Apar Industries Ltd",
     "text": "Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group. Details are attached.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-18T12:46:04.370387",
-    "company": "Shilpa Medicare Ltd",
-    "text": "[Value: RS 258 CRORE (VIA NEWS)] Receipt of order from RD, MCA for Shifting of Registered Office from state of Karnataka to Maharashtra.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-18T12:46:03.550571",
-    "company": "Rajesh Power Services Ltd",
-    "text": "[Value: 1,629 CRORE (VIA NEWS)] Intimation for Order received from Gujarat Energy Transmission Corporation Limited (GETCO)",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
