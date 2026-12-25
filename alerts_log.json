@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25T19:01:29.525034",
+    "company": "Bloom Dekor Ltd-$",
+    "text": "Bloom Dekor Ltd-has informed BSE that the meeting of the Board of Directors of the Company is scheduled on 30/12/2026 ,inter alia, to consider and approve the issuance of Zero Coupon Optionally Convertible Non-Cumulative Redeemable Preference Shares (OCRPS) on a preferential basis/private placement basis, in accordance with and pursuant to the Resolution Plan approved by the Hon'ble National Company Law Tribunal, Ahmedabad Bench ('NCLT'), vide its order dated June 18, 2026, under the provisions ",
+    "categories": "Financial/Results",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-25T18:31:29.747853",
     "company": "Jyoti Ltd-$",
     "text": "[Value: RS 57.67 CRORE (VIA NEWS)] Receipt of Purchase Order",
@@ -1915,27 +1922,6 @@
     "company": "Shayona Engineering Ltd",
     "text": "[Value: RS. 44.20 LAKH (VIA NEWS)] Intimation of receipt of Purchase Order",
     "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-18T13:16:07.609949",
-    "company": "Shilpa Medicare Limited",
-    "text": "Shilpa Medicare Limited has informed the Exchange regarding 'Receipt of Order for Shifting of Registered Office of from State of Karnataka to the state of Maharashtra.'.",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-18T13:16:06.454372",
-    "company": "Apar Industries Limited",
-    "text": "Apar Industries Limited has informed the Exchange regarding 'Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group'.",
-    "categories": "M&A/Corporate Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-18T13:16:04.618272",
-    "company": "Apar Industries Ltd",
-    "text": "Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group. Details are attached.",
-    "categories": "M&A/Corporate Action",
     "source": "BSE"
   }
 ]
