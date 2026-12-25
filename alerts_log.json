@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25T16:15:57.603862",
+    "company": "Cantabil Retail India Ltd",
+    "text": "[Value: 1,000 CRORE (VIA NEWS)] Order received from Haryana State Pollution Control Board, Panchkula granting Suspension/Revocation of the previously issued closure directions of its manufacturing facility located at Plot No. 359,360 & 361, Sector 17, Phase 4B, HSIIDC IE, Bahadurgarh, Haryana - 124507.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-25T15:45:55.265494",
     "company": "Admach Systems Ltd",
     "text": "[Value: RS 53.1 LAKH (VIA NEWS)] Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order.",
@@ -1929,20 +1936,6 @@
     "company": "Man Infraconstruction Ltd",
     "text": "Please find enclosed copies of Post Buyback Public Announcement advertisement pertaining to closure of Buyback.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-18T10:31:49.045970",
-    "company": "Capacit'e Infraprojects Limited",
-    "text": "Capacite Infraprojects Limited has informed the Exchange regarding 'Letter of Acceptance from Central Public Works Department (CPWD)'.",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-18T10:31:47.211700",
-    "company": "Capacite Infraprojects Ltd",
-    "text": "[Value: 199 CRORE (VIA NEWS)] Letter of Acceptance from Central Public Works Department",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
