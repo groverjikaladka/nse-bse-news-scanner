@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26T17:31:29.141514",
+    "company": "Neueon Corporation Ltd",
+    "text": "[Value: 6.58 CRORE (VIA NEWS)] Inter-company loan agreement with Neueon Consol Private Limited as per attached letter.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-26T17:31:28.397524",
+    "company": "Neueon Corporation Ltd",
+    "text": "Inter-company loan agreement with Neueon Steels Private Limited as per attached letter.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-26T16:01:21.582988",
     "company": "Sanmit Infra Ltd",
     "text": "[Value: RS. 525.31 CRORE (VIA NEWS)] Enclosed herewith Work Order Received to Subsidary M/s. Sanmit Truevalue Infraprojects Private Limited relating to Micro Surfacing Work from M/s. Shiv Parvati Construction",
@@ -1522,13 +1536,6 @@
     "date": "2026-12-19T14:01:14.112434",
     "company": "Emrock Corporation Ltd",
     "text": "Disclosure u/r 30of SEBI (LODR) 2015, Confirmation of Power purchase agreement of 4 MW  with UGVCL.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-19T12:01:12.885643",
-    "company": "Technocraft Ventures Ltd",
-    "text": "Intimation of receipt of lowest bidder(L-1) from Jabalpur Municipal Corporation for Construction of Sewerage in left over area of Jabalpur. The estimated value of work order is approximately Rs. 210.50 Crore.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
