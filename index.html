@@ -46,15 +46,15 @@ tr.hidden { display: none; }
 <body>
 <div class="header">
 <h1>Market <span>Intelligence</span> Dashboard</h1>
-<span class="updated">Last updated: 27 Dec 2026, 03:15 PM IST</span>
+<span class="updated">Last updated: 27 Dec 2026, 03:31 PM IST</span>
 </div>
 <div class="stats">
 <div class="stat" onclick="filterBy('all')" id="stat-all">
-<div class="stat-value">204</div>
+<div class="stat-value">205</div>
 <div class="stat-label">All Alerts (Last 7 Days)</div>
 </div>
 <div class="stat" onclick="filterBy('Order')" id="stat-order">
-<div class="stat-value">97</div>
+<div class="stat-value">98</div>
 <div class="stat-label">Order Wins / Contracts</div>
 </div>
 <div class="stat" onclick="filterBy('Drug')" id="stat-drug">
@@ -74,7 +74,13 @@ tr.hidden { display: none; }
 <div class="table-wrap">
 <table>
 <thead><tr><th>Time (IST)</th><th>Company</th><th>Announcement</th><th>Category</th><th>Source</th></tr></thead>
-<tbody id="table-body"><tr data-category="M&A/Corporate Action">
+<tbody id="table-body"><tr data-category="Order/MoU/Contract">
+<td class="date">27 Dec 2026, 03:31 PM</td>
+<td class="company">Anand Seamless Ltd</td>
+<td class="text">The Company has received an order from BEML Limited, a Government of India, for the supply of seamless tubes value of Rs. 12.90 Lakhs (Inclusive of GST).</td>
+<td><span class="badge" style="background:#0ea5e9">Order/MoU/Contract</span></td>
+<td><span class="source">BSE</span></td>
+</tr><tr data-category="M&A/Corporate Action">
 <td class="date">26 Dec 2026, 08:15 PM</td>
 <td class="company">Kiran Syntex Ltd</td>
 <td class="text">Kiran Syntex Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 04/01/2027 ,inter alia, to consider and approve the Scheme of Merger between Kiran Syntex Limited (Transferee Company) and Gujarat Kiran Polytex Limited (Transferor Company).</td>
