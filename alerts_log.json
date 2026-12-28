@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28T14:02:25.700836",
+    "company": "Sudeep Pharma Limited",
+    "text": "[Value: INR 1,200 CRORE (VIA NEWS)] Sudeep Pharma Limited has informed the Exchange about Memorandum of Understanding/Agreements",
+    "categories": "Order/MoU/Contract",
+    "source": "NSE"
+  },
+  {
+    "date": "2026-12-28T14:02:24.559666",
+    "company": "Sudeep Pharma Ltd",
+    "text": "[Value: INR 1,200 CRORE (VIA NEWS)] Intimation for signing of Binding Head of Agreement by Sudeep Advanced Materials Private Limited (wholly owned subsidiary of Sudeep Pharma Limited)",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-28T13:46:28.888357",
     "company": "Gokaldas Exports Limited",
     "text": "Gokaldas Exports Limited has informed the Exchange about allotment of equity shares of the Company pursuant to the Scheme of Amalgamation of BRFL Textiles Private Limited with Gokaldas Exports Limited and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013.",
@@ -1466,13 +1480,6 @@
     "date": "2026-12-21T09:15:59.734466",
     "company": "Blue Cloud Softech Solutions Ltd",
     "text": "[Value: RS 3,000 CRORE (VIA NEWS)] Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Memorandum of Understanding with SRM Institute of Science and Technology, Ramapuram, Chennai",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-21T08:31:34.636846",
-    "company": "Azad Engineering Ltd",
-    "text": "[Value: 52.68 CRORE (VIA NEWS)] Intimation of signing of Amendment Agreement to the Long Term Supply Agreement with GE Steam Power Switzerland GmbH acting through its GE Vernova Power Business",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
