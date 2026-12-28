@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-28T17:16:15.616638",
+    "company": "Annu Projects Ltd",
+    "text": "Annu Projects led JV secures Rs. 52.42 crores for wastewater infrastructure project under Namami Gange Programme in Muzaffarpur.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-28T17:16:14.983554",
+    "company": "Mangalam Drugs & Organics Ltd",
+    "text": "Intimation regarding receipt of certified order copy from NCLT Mumbai Bench dated 24.12.2026 for Scheme of Merger.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-28T17:16:14.311394",
+    "company": "Oriental Rail Infrastructure Ltd",
+    "text": "[Value: 630.61 CRORE (VIA NEWS)] Intimation of receipt of LOA by Oriental Foundry Private Limited, Wholly-Owned Subsidiary of the Company for Smart Wagon",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2026-12-28T17:16:13.247771",
+    "company": "Supriya Lifescience Ltd",
+    "text": "Report on Daily Buyback of Shares is enclosed.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-28T17:01:27.175733",
     "company": "Kama Holdings Ltd-$",
     "text": "Intimation of Record date for Buyback",
@@ -1502,13 +1530,6 @@
     "company": "Hitech Corporation Ltd-$",
     "text": "Receipt of Exit Offer Public Announcement in accordance with the provisions of SEBI Delisting Regulations.",
     "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-21T11:45:55.331256",
-    "company": "Desco Infratech Ltd",
-    "text": "The Company has received Work Order from Suroj Buildcon Pvt Ltd amounting to Rs. 44.21 Million",
-    "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
 ]
