@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-28T15:32:54.495892",
+    "company": "Sharda Motor Industries Ltd",
+    "text": "Commencement of Commercial production at new plant at Haridwar",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
     "date": "2026-12-28T14:02:25.700836",
     "company": "Sudeep Pharma Limited",
     "text": "[Value: INR 1,200 CRORE (VIA NEWS)] Sudeep Pharma Limited has informed the Exchange about Memorandum of Understanding/Agreements",
@@ -1452,34 +1459,6 @@
     "date": "2026-12-21T11:15:59.459196",
     "company": "Praxis Home Retail Ltd",
     "text": "[Value: 51.61 CRORE (VIA NEWS)] Announcement under Regulation 30 (LODR)",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-21T09:31:26.921792",
-    "company": "Keystone Realtors Ltd",
-    "text": "[Value: 405 CRORE (VIA NEWS)] Entering into non-binding MOU with Marubeni Corporation",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-21T09:31:25.979864",
-    "company": "Skipper Ltd",
-    "text": "Press Release on receipt of Order of Rs. 1520 Crores for several Domestic and International T&D projects.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-21T09:16:01.181631",
-    "company": "Blue Cloud Softech Solutions Limited",
-    "text": "[Value: RS 3,000 CRORE (VIA NEWS)] Blue Cloud Softech Solutions Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Memorandum of Understanding with SRM Institute of Science and Technology, Ramapuram, Chennai\".",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-21T09:15:59.734466",
-    "company": "Blue Cloud Softech Solutions Ltd",
-    "text": "[Value: RS 3,000 CRORE (VIA NEWS)] Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Memorandum of Understanding with SRM Institute of Science and Technology, Ramapuram, Chennai",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
