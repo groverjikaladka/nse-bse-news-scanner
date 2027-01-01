@@ -1,5 +1,110 @@
 [
   {
+    "date": "2027-01-01T16:46:03.623140",
+    "company": "Subex Ltd",
+    "text": "[Value: RS 1.02 LAKH (VIA NEWS)] Subex secured an order from a leading telecommunications operator in Southeast Asia",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:46:02.660978",
+    "company": "Bhageria Industries Ltd",
+    "text": "We are pleased to inform you that the Company has Successfully commissioned the expand capacity and commenced commercial production of H-Acid  capacity expansion at Boisar Tarapur Plant.",
+    "categories": "Capacity/Expansion",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:46:01.882806",
+    "company": "Canara HSBC Life Insurance Company Ltd",
+    "text": "[Value: 1 CRORE (VIA NEWS)] Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:46:00.826994",
+    "company": "Faalcon Concepts Ltd",
+    "text": "Received new work order amount Rs. 1.40 cr",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:46:00.188235",
+    "company": "Rajasthan Securities Ltd",
+    "text": "[Value: 1 CRORE (VIA NEWS)] Intimation pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Loan Agreement between Holding company and Wholly owned subsidiary company",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:59.290057",
+    "company": "LCC Projects Ltd",
+    "text": "We are pleased to inform you that LCC Projects Limited -Patel Infrastructure Limited JV- (LCC-PIL (JV)) has received a letter of acceptance from Gujarat Metro Rail Corporation (GMRC) Limited for a contract value of INR. 601.09 crore (excluding GST).",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:58.678099",
+    "company": "Suratwwala Business Group Ltd",
+    "text": "[Value: 38 CRORE (VIA NEWS)] The Company has received Part Occupancy Certificate for buildings C, D, and E - The Tower of Dreams of Project Suratwala Mark Plazzo  Hinjawadi Pune.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:57.691140",
+    "company": "Alldigi Tech Ltd",
+    "text": "Intimation on Submission of Post Buyback Public Announcement",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:57.025099",
+    "company": "TVS Supply Chain Solutions Ltd",
+    "text": "TVS Supply Chain Solutions Limited has informed the exchange about Intimation of the Effective date of Scheme of Amalgamation.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:56.395213",
+    "company": "Dhampur Bio Organics Ltd",
+    "text": "Submission of daily buyback report",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:55.780442",
+    "company": "Prozone Realty Ltd",
+    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Friday, January 01, 2027.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:55.116467",
+    "company": "JSW Energy Ltd",
+    "text": "Intimation of (i) occurrence of the Effective Date, and (ii) fixation of the Record Date for the allotment of shares, pursuant to the Scheme of Arrangement between                 GE Power India Limited ('Demerged Company' or 'GEPIL') and JSW Energy Limited ('Resulting Company' or 'Company') and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:54.499965",
+    "company": "Dalmia Bharat Ltd",
+    "text": "Please find attached Daily Buyback Report.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:53.872685",
+    "company": "GE Power India Ltd",
+    "text": "GE Power India Limited has informed the Exchange that 15-Jan-2027 is fixed as Record date for the purpose of determining the Eligible Shareholders of the Company to whom equity shares of JSW Energy Limited will be allotted in accordance with Clause 6 of Part II of the Scheme, based on the Share Entitlement Ratio.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-01T16:45:53.242368",
+    "company": "Kairosoft AI Solutions Ltd",
+    "text": "[Value: 10.65 CRORE (VIA NEWS)] The company has received letter from SEBI. It follows the visit of SEBI officials on 28th Dec 2026. SEBI has observed material inconsistencies between the POs and Page 40 of LOF. SEBI has advised the company to disclose these inconsistencies and its clarification to investors before any fund raising.  Accordingly the company is filing the disclosure to the shareholders along with the clarifications.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2027-01-01T10:46:06.149332",
     "company": "BASF India Ltd",
     "text": "Intimation of Record Date for determining the Eligible Shareholders to whom the Equity Shares of BASF Agricultural Solutions India Limited would be allotted pursuant to the Scheme of Arrangement.",
@@ -1557,20 +1662,6 @@
     "date": "2026-12-25T12:01:12.737186",
     "company": "Annu Projects Ltd",
     "text": "[Value: 2,000 CRORE (VIA NEWS)] Intimation regarding Receipt of Letter of Acceptance from Eastern Railway, Howrah Division.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T10:31:33.963190",
-    "company": "ETERNAL LIMITED",
-    "text": "[Value: 92 CRORE (VIA NEWS)] Eternal Limited has informed the exchange regarding the order received from Deputy Commissioner of State Tax, Pune, Maharashtra.",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-25T10:31:32.129888",
-    "company": "Eternal Ltd",
-    "text": "[Value: 92 CRORE (VIA NEWS)] Eternal Limited has informed the exchange regarding the order received from Deputy Commissioner of State Tax, Pune, Maharashtra.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
