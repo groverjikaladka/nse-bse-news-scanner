@@ -1,5 +1,54 @@
 [
   {
+    "date": "2027-01-02T00:01:24.924892",
+    "company": "Supriya Lifescience Ltd",
+    "text": "Report on daily buyback of shares is enclosed.",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-02T00:01:24.359398",
+    "company": "DCW Ltd",
+    "text": "This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back on Friday, January 01, 2027",
+    "categories": "M&A/Corporate Action",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-02T00:01:23.737197",
+    "company": "GRE Renew Enertech Ltd",
+    "text": "[Value: RS 17.23 CRORE (VIA NEWS)] Business Update on Order Received (Fortnightly Update)",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-02T00:01:22.791071",
+    "company": "Anand Rathi Share And Stock Brokers Ltd",
+    "text": "[Value: RS 23 CRORE (VIA NEWS)] Intimation under regulation 30 for Receipt of Order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-02T00:01:20.771412",
+    "company": "RITES Ltd",
+    "text": "Intimation regarding major order secured from Reserve Bank of India",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-02T00:01:19.535014",
+    "company": "State Bank of India",
+    "text": "[Value: 14,000 CRORE (VIA NEWS)] GST Order",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
+    "date": "2027-01-02T00:01:18.436371",
+    "company": "TVS Supply Chain Solutions Ltd",
+    "text": "[Value: 491 CRORE (VIA NEWS)] TVS Supply Chain Solutions limited has received orders from Tax authorities.",
+    "categories": "Order/MoU/Contract",
+    "source": "BSE"
+  },
+  {
     "date": "2027-01-01T16:46:03.623140",
     "company": "Subex Ltd",
     "text": "[Value: RS 1.02 LAKH (VIA NEWS)] Subex secured an order from a leading telecommunications operator in Southeast Asia",
@@ -1522,146 +1571,6 @@
     "date": "2026-12-25T18:31:29.747853",
     "company": "Jyoti Ltd-$",
     "text": "[Value: RS 57.67 CRORE (VIA NEWS)] Receipt of Purchase Order",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T18:15:57.246309",
-    "company": "POCL Enterprises Ltd",
-    "text": "Intimation of Newspaper Advertisements with regard to the notice of hearing of Company Petition on January 27, 2027, pursuant to the directions of the Hon''ble NCLT, Chennai, vide order dated December 16, 2026, in connection with the proposed Scheme of Amalgamation of Planetfirst Green Private Limited (Transferor Company) with and into the Company and their respective Shareholders and Creditors.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T18:15:56.678998",
-    "company": "RailTel Corporation of India Ltd",
-    "text": "New Order Received",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T17:31:28.519680",
-    "company": "Vipul Organics Ltd",
-    "text": "[Value: 175 CRORE (VIA NEWS)] Receipt of order from GST Department",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T17:15:57.846384",
-    "company": "IOL Chemicals and Pharmaceuticals Limited",
-    "text": "IOL Chemicals and Pharmaceuticals Limited has informed the Exchange about USFDA Inspection at the Company's Manufacturing Facility at Barnala, Punjab",
-    "categories": "Regulatory/Drug Approval",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-25T17:15:56.554512",
-    "company": "Smaart Tech Services Ltd",
-    "text": "[Value: 900 CRORE (VIA NEWS)] Intimation for receiving works order",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T16:46:22.523020",
-    "company": "Kesar Enterprises Ltd-$",
-    "text": "[Value: 48.41 CRORE (VIA NEWS)] The Board of Directors at their meeting held on 25.12.2026 has approved an itemised sale of assets of the Undertaking on a going concern basis of Sugar Plant, Distillery, Cogen Plant and associated land at Baheri, District Bareilly, U.P. and execution of MOU.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T16:46:21.511911",
-    "company": "IOL Chemicals & Pharmaceuticals Ltd",
-    "text": "USFDA Inspection at the Company''s Manufacturing Facility at Barnala, Punjab",
-    "categories": "Regulatory/Drug Approval",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T16:46:20.839679",
-    "company": "Mid East Portfolio Management Ltd",
-    "text": "Execution of Strategic Investment, Share Subscription and Shareholders'' Agreement",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T16:15:57.603862",
-    "company": "Cantabil Retail India Ltd",
-    "text": "[Value: 1,000 CRORE (VIA NEWS)] Order received from Haryana State Pollution Control Board, Panchkula granting Suspension/Revocation of the previously issued closure directions of its manufacturing facility located at Plot No. 359,360 & 361, Sector 17, Phase 4B, HSIIDC IE, Bahadurgarh, Haryana - 124507.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T15:45:55.265494",
-    "company": "Admach Systems Ltd",
-    "text": "[Value: RS 53.1 LAKH (VIA NEWS)] Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order.",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T15:15:59.411430",
-    "company": "Minda Corporation Limited",
-    "text": "[Value: RS 2.37 CRORE (VIA NEWS)] Minda Corporation Limited has informed the Exchange about Memorandum of Understanding/Agreements",
-    "categories": "Order/MoU/Contract",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-25T15:15:57.499344",
-    "company": "AMJ Land Holdings Ltd",
-    "text": "[Value: 5.52 CRORE (VIA NEWS)] Intimation of Order received from Maharashtra Goods and Service Tax Department",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T15:15:56.535643",
-    "company": "Achyut Healthcare Ltd",
-    "text": "Receipt of the Observation Letter with ''no adverse observation'' form BSE Limited in relation to the Scheme of Amalgamation of Achyut Healthcare Limited with and into Zenith Healthcare Limited and their respective shareholders and creditors under sections 230 to 232 and other applicable provisions of the Companies Act, 2013.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T15:01:13.666809",
-    "company": "Zenith Healthcare Ltd",
-    "text": "Receipt of the Observation Letter with ''no adverse observations'' from BSE Limited in relation to the Scheme of Amalgamation of Achyut Healthcare Limited with and into Zenith Healthcare Limited and their respective shareholders and creditors under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013.",
-    "categories": "M&A/Corporate Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T14:31:30.830195",
-    "company": "Sellwin Traders Ltd",
-    "text": "[Value: 50.54 CRORE (VIA NEWS)] Memorandum of Understanding",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T14:31:29.990265",
-    "company": "Cryogenic Ogs Ltd",
-    "text": "We hereby infrom regarding receipt of Order by our Subsidiary Company, Infravolt Engineering Private Limited, from a Multinational Company amounting of Rs. 9.77 Crore for supply of Power Module Components. The Intimation is made by the Company on voluntary basis",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T14:16:01.862250",
-    "company": "Acutaas Chemicals Limited",
-    "text": "Acutaas Chemicals Limited has informed the Exchange about Action(s) initiated or orders passed - Receipt of Show Cause Notice from the CGST & CE, Surat",
-    "categories": "Litigation/Regulatory Action",
-    "source": "NSE"
-  },
-  {
-    "date": "2026-12-25T14:16:00.303774",
-    "company": "Acutaas Chemicals Ltd",
-    "text": "Company has received Show cause Notice from the CGST &CE Authority, Surat as per the details enclosed.",
-    "categories": "Litigation/Regulatory Action",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T13:15:54.236402",
-    "company": "Artefact Projects Ltd",
-    "text": "[Value: RS 55.46 LAKH (VIA NEWS)] Letter of Award",
-    "categories": "Order/MoU/Contract",
-    "source": "BSE"
-  },
-  {
-    "date": "2026-12-25T12:01:12.737186",
-    "company": "Annu Projects Ltd",
-    "text": "[Value: 2,000 CRORE (VIA NEWS)] Intimation regarding Receipt of Letter of Acceptance from Eastern Railway, Howrah Division.",
     "categories": "Order/MoU/Contract",
     "source": "BSE"
   }
